@@ -10,11 +10,17 @@ export const metadata: Metadata = {
 
 const newsletters = [
   {
+    slug: "weekly-funding-digest-nov-30-dec-4-2026",
+    title: "Weekly Funding Digest",
+    date: "November 30–December 4, 2026",
+    description: "Our comprehensive weekly breakdown of new federal, state, and foundational funding opportunities across key sectors.",
+    isLatest: true,
+  },
+  {
     slug: "weekly-funding-digest-nov-23-27-2026",
     title: "Weekly Funding Digest",
     date: "November 23–27, 2026",
     description: "Our comprehensive weekly breakdown of new federal, state, and foundational funding opportunities across key sectors.",
-    isLatest: true,
   },
   {
     slug: "weekly-funding-digest-nov-2-6-2026",

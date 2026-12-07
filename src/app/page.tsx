@@ -60,6 +60,14 @@ export default async function HomePage() {
   const featuredStudies = caseStudies.slice(0, 4);
   const latestPosts = [
     {
+      slug: "/newsletters/weekly-funding-digest-nov-30-dec-4-2026",
+      category: "Digest",
+      title: "Weekly Funding Digest: Nov 30–Dec 4, 2026",
+      excerpt: "Our comprehensive weekly breakdown of new federal, state, and foundational funding opportunities across key sectors.",
+      date: "2026-11-30",
+      readMinutes: 7
+    },
+    {
       slug: "/newsletters/weekly-funding-digest-nov-23-27-2026",
       category: "Digest",
       title: "Weekly Funding Digest: Nov 23–27, 2026",

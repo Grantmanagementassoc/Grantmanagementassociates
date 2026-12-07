@@ -17,9 +17,16 @@ import oct19Data from "@/data/newsletters/oct-19-23-2026.json";
 import oct26Data from "@/data/newsletters/oct-26-30-2026.json";
 import nov2Data from "@/data/newsletters/nov-2-6-2026.json";
 import nov23Data from "@/data/newsletters/nov-23-27-2026.json";
+import nov30Data from "@/data/newsletters/nov-30-dec-4-2026.json";
 
 // In a real app, this would come from a database or CMS.
 const availableNewsletters = {
+  "weekly-funding-digest-nov-30-dec-4-2026": {
+    title: "Weekly Funding Digest",
+    date: "November 30–December 4, 2026",
+    author: "GMA Editorial Team",
+    data: nov30Data
+  },
   "weekly-funding-digest-nov-23-27-2026": {
     title: "Weekly Funding Digest",
     date: "November 23–27, 2026",
