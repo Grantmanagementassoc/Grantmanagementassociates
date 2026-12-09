@@ -29,6 +29,15 @@ export const categories: string[] = [
 
 export const articles: Article[] = [
   {
+    "slug": "winning-the-award-is-half-the-work-kristin-cooper",
+    "image": "/images/blog/winning-the-award-is-half-the-work-kristin-cooper.png",
+    "title": "Winning the Award Is Half the Work",
+    "category": "LinkedIn Article",
+    "date": "2026-11-10",
+    "author": "Kristin Cooper",
+    "excerpt": "After the cliff, more water dollars come straight from federal agencies, with more obligations and more risk. Here's how to keep what you win."
+  },
+  {
     "slug": "part-3-year-three-becoming-major-defense-supplier-kristin-cooper-bheic",
     "image": "/images/blog/part-3-year-three-becoming-major-defense-supplier-kristin-cooper-bheic.jpg",
     "title": "Part 3: Year Three — Becoming a Major Defense Supplier",
