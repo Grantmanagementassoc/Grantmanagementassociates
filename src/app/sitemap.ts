@@ -3,6 +3,7 @@ import { services, industries, caseStudies, results, site } from "@/lib/content"
 import { articles } from "@/lib/scraped-articles";
 
 const newsletterSlugs = [
+  "weekly-funding-digest-dec-7-11-2026",
   "weekly-funding-digest-nov-30-dec-4-2026",
   "weekly-funding-digest-nov-23-27-2026",
   "weekly-funding-digest-nov-2-6-2026",

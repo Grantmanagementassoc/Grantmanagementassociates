@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 };
 
 const newsletterSlugs = [
+  { slug: "weekly-funding-digest-dec-7-11-2026", title: "Dec 7–11, 2026" },
   { slug: "weekly-funding-digest-nov-30-dec-4-2026", title: "Nov 30–Dec 4, 2026" },
   { slug: "weekly-funding-digest-nov-23-27-2026", title: "Nov 23–27, 2026" },
   { slug: "weekly-funding-digest-nov-2-6-2026", title: "Nov 2–6, 2026" },
