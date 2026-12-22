@@ -62,7 +62,7 @@ export default function FirmPage() {
         <div className="glass rounded-3xl p-10 md:p-14 grid gap-8 sm:grid-cols-2 md:grid-cols-4">
           <Stat value={site.totalSecured} label="Total funding secured" />
           <Stat value="500+" label="Organizations served" />
-          <Stat value="60+" label="Experts, including 15 PhDs" />
+          <Stat value="60+" label="Experts, including 17 PhDs" />
           <Stat value={`${site.yearsExperience}+`} label={`Years since ${site.founded}`} />
         </div>
       </Section>
