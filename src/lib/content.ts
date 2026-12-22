@@ -29,6 +29,7 @@ export const site = {
     linkedin: "https://www.linkedin.com/company/grant-management-associates",
     twitter: "https://twitter.com/grantmgmtassoc",
     facebook: "https://www.facebook.com/grantmanagementassoc",
+    youtube: "https://www.youtube.com/channel/UC1orU0_ZwiSwfVzBX7Vba7g",
   },
   certifications: ["WOSB — Women-Owned Small Business", "NWBOC Women's Business Enterprise"],
 };
