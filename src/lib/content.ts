@@ -376,6 +376,8 @@ export type Industry = {
   name: string;
   icon: string;
   blurb: string;
+  metaTitle?: string;
+  metaDescription?: string;
   detail: string;
   stats: { label: string; value: string }[];
   agencies: string[];
@@ -388,6 +390,9 @@ export const industries: Industry[] = [
     name: "Clean Energy & Sustainability",
     icon: "Zap",
     blurb: "IRA, IIJA, and DOE Loan Programs — we've navigated them from day one.",
+    metaTitle: "Clean Energy Grant Consultants",
+    metaDescription:
+      "Clean energy grant consultants for developers, utilities and manufacturers. GMA supports DOE, EPA and USDA applications for solar, storage, hydrogen and nuclear.",
     detail:
       "From utility-scale solar and battery storage to advanced nuclear and hydrogen, GMA has secured hundreds of millions in DOE, DOE-LPO, and EPA funding for developers, utilities, and OEMs.",
     stats: [{ label: "Sector funding secured", value: "$680M+" }, { label: "DOE programs won", value: "24" }],
@@ -399,6 +404,9 @@ export const industries: Industry[] = [
     name: "Transportation & Transit",
     icon: "Train",
     blurb: "FTA Low-No, RAISE, CRISI, INFRA, Bridge, Charging & Fueling — done, done, done.",
+    metaTitle: "Transportation Grant Consultants",
+    metaDescription:
+      "Transportation grant consultants for transit agencies, ports, rail operators and airports, covering FTA, FRA, FHWA, MARAD and FAA funding programs.",
     detail:
       "GMA has secured transformative funding for transit agencies, ports, rail operators, and airports — including a $117M FTA Low-No award for Golden Empire Transit District.",
     stats: [{ label: "Transit awards", value: "$310M+" }, { label: "Zero-emission bus deployments", value: "18" }],
@@ -410,6 +418,9 @@ export const industries: Industry[] = [
     name: "Technology & Innovation",
     icon: "Satellite",
     blurb: "CHIPS, NIST, NSF, DoD RDT&E — bringing federal capital to deep tech.",
+    metaTitle: "Technology Grant Consultants",
+    metaDescription:
+      "Grant consultants for technology companies seeking NIST, NSF, DoD and CHIPS funding, from wireless and semiconductors to quantum, AI and advanced manufacturing.",
     detail:
       "Wireless infrastructure, semiconductors, quantum, AI, and advanced manufacturing. Our JMA Wireless win alone unlocked $43.9M under the CHIPS ecosystem.",
     stats: [{ label: "Deep-tech awards", value: "$220M+" }, { label: "CHIPS applications", value: "11" }],
@@ -452,6 +463,9 @@ export const industries: Industry[] = [
     name: "Tribal Nations",
     icon: "Feather",
     blurb: "BIA, IHS, EPA-IEED, DOE-IE, and Tribal set-asides across IIJA/IRA.",
+    metaTitle: "Grant Consultants for Tribal Nations",
+    metaDescription:
+      "GMA works in partnership with Tribal governments and enterprises, respecting Tribal sovereignty, on BIA, IHS, DOE, EPA and USDA Rural Development grants.",
     detail: "GMA works in partnership with Tribal governments and enterprises with cultural humility, sovereignty-first process, and deep federal expertise.",
     stats: [{ label: "Tribal partners", value: "22" }, { label: "Awards secured", value: "$85M+" }],
     agencies: ["BIA", "IHS", "DOE-IE", "EPA-IEED", "USDA-RD"],
@@ -492,6 +506,9 @@ export const industries: Industry[] = [
     name: "Agriculture & Rural Development",
     icon: "Wheat",
     blurb: "USDA, rural infrastructure, and food-system funding—built for the realities of rural America.",
+    metaTitle: "USDA & Rural Development Grant Consultants",
+    metaDescription:
+      "USDA and rural development grant consultants for agriculture, food systems and rural infrastructure projects, including California state funding programs.",
     detail: "From agricultural innovation and food systems to rural infrastructure and domestic supply chains, GMA helps organizations turn complex federal and state priorities into fundable projects.",
     stats: [{ label: "Funding secured", value: "$33M+" }, { label: "Recent wins", value: "10+" }],
     agencies: ["USDA", "USDA Rural Development", "CDFA", "California Energy Commission"],

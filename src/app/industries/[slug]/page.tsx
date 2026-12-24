@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { slug } = await params;
   const i = industries.find((x) => x.slug === slug);
   if (!i) return { title: "Industry" };
-  return { title: i.name, description: i.blurb };
+  return { title: i.metaTitle ?? i.name, description: i.metaDescription ?? i.blurb };
 }
 
 export default async function IndustryDetail({ params }: { params: Promise<Params> }) {
