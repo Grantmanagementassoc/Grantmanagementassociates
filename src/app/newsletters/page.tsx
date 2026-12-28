@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { ArrowRight, FileText } from "lucide-react";
 import { ScrollReveal } from "@/components/site/scroll-reveal";
 

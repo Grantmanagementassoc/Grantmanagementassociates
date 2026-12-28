@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { useMemo, useState } from "react";
 import { GlassCard } from "@/components/site/ui";
 import { ChevronDown } from "lucide-react";

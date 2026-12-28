@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, Variants } from "framer-motion";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import * as Icons from "lucide-react";
 import { GlassCard } from "@/components/site/ui";
 

@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { ArrowRight } from "lucide-react";
 import { NewsletterTabs } from "@/components/newsletters/newsletter-tabs";
 import { ShareButtons } from "@/components/newsletters/share-buttons";

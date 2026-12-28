@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { articles } from "@/lib/scraped-articles";
 import { BackgroundGrid } from "@/components/site/ui";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 export async function generateStaticParams() {
   return articles.map((a) => ({

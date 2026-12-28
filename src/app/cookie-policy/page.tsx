@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/site/legal-page";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 export const metadata: Metadata = { 
   title: "Cookie Policy",

@@ -1,5 +1,5 @@
 import React from "react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { Breadcrumbs, BackgroundGrid } from "@/components/site/ui";
 import { Download, ArrowLeft, CheckCircle } from "lucide-react";
 

@@ -1,5 +1,5 @@
 import React from "react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { Section, Eyebrow, Breadcrumbs, BackgroundGrid } from "@/components/site/ui";
 
 export default function ThankYouPage() {

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site/link";
 import Image from "next/image";
 import { Section, SectionTitle, Eyebrow, GlassCard, Stat, Accordion, CTACard, BackgroundGrid } from "@/components/site/ui";
 import { LogoTicker } from "@/components/site/logo-ticker";

@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { Droplets, CheckCircle, ArrowRight, ShieldCheck, FileText, BarChart3, Users } from "lucide-react";
 
 const captureStages = [
