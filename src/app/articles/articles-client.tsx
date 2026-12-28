@@ -30,7 +30,7 @@ function ArticleCard({ post }: { post: Article }) {
           <div className="text-xs uppercase tracking-widest text-cyan-600 dark:text-cyan-300 font-semibold">{post.category}</div>
           {post.date && <time dateTime={post.date} className="mt-2 mb-3 text-sm text-muted">{formatDate(post.date)}</time>}
           <h3 className="text-xl font-semibold text-foreground group-hover:text-cyan-300 transition-colors duration-300 mb-3">{post.title}</h3>
-          <p className="text-muted text-sm flex-grow opacity-90 leading-relaxed line-clamp-4">{post.excerpt.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").trim()}</p>
+          <div className="flex-1"><p className="text-muted text-sm opacity-90 leading-relaxed line-clamp-4">{post.excerpt.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").trim()}</p></div>
           <div className="mt-6 pt-4 border-t border-black/5 dark:border-white/5 text-cyan-600 dark:text-cyan-300 font-semibold text-sm flex items-center gap-2">
             Read article <span className="group-hover:translate-x-1 transition-transform duration-300">→</span>
           </div>
