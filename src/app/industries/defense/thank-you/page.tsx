@@ -24,7 +24,7 @@ export default function ThankYouPage() {
             
             <div className="mt-12">
               <a 
-                href="/GMA_Defense_Tech_Playbook.pdf" 
+                href="/GMA_Defense_Tech_Playbook_2026.pdf" 
                 download="GMA_Defense_Tech_Playbook.pdf"
                 className="btn-primary inline-flex"
                 target="_blank"

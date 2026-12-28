@@ -22,6 +22,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: '/GMA_Defense_Tech_Playbook.pdf', destination: '/GMA_Defense_Tech_Playbook_2026.pdf', permanent: false },
       { source: '/founder', destination: '/about/team', permanent: true },
       { source: '/blog', destination: '/articles', permanent: true },
       { source: '/blog/:path*', destination: '/articles', permanent: true },
