@@ -28,7 +28,7 @@ export default function CaseStudiesPage() {
           <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-8">
             <Stat value={site.totalSecured} label="Total secured" />
             <Stat value="500+" label="Clients served" />
-            <Stat value="60+" label="Experts, including 15 PhDs" />
+            <Stat value="60+" label="Experts, including 17 PhDs" />
             <Stat value={`${site.yearsExperience}+`} label="Years" />
           </div>
         </div>

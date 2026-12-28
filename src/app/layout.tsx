@@ -44,7 +44,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     foundingDate: `${site.founded}-01-01`,
     telephone: site.phone,
     email: site.email,
-    sameAs: [site.social.linkedin, site.social.twitter, site.social.facebook],
+    sameAs: [site.social.linkedin, site.social.twitter, site.social.facebook, site.social.youtube],
     address: site.addresses.map((a) => ({
       "@type": "PostalAddress",
       streetAddress: a.line1,

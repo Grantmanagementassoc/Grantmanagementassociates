@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { slug } = await params;
   const s = services.find((x) => x.slug === slug);
   if (!s) return { title: "Service" };
-  return { title: s.title, description: s.tagline };
+  return { title: s.metaTitle ?? s.title, description: s.metaDescription ?? s.tagline };
 }
 
 function enhanceHtml(html: string | undefined) {
