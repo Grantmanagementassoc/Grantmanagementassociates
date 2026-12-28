@@ -44,7 +44,7 @@ export function ClientsClient({ clients }: { clients: Client[] }) {
         
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-6 relative z-10">
           {displayedClients
-            .sort((a, b) => a.name.localeCompare(b.name))
+            .sort((a, b) => Number(!a.image) - Number(!b.image) || a.name.localeCompare(b.name))
             .map((client) => (
               <ClientLogoCard key={client.name} client={client} />
           ))}
