@@ -92,6 +92,7 @@ export default function SitemapPage() {
             <div className="text-xs uppercase tracking-widest text-cyan-300">Intelligence & Articles</div>
             <ul className="mt-4 space-y-2">
               <li><Link className="text-muted hover:text-foreground font-medium" href="/articles">All 90+ Articles & Insights</Link></li>
+              <li><Link className="text-muted hover:text-foreground font-medium" href="/playbooks">Funding Playbooks</Link></li>
               <li><Link className="text-muted hover:text-foreground font-medium" href="/newsletters">Weekly Funding Digests</Link></li>
               {newsletterSlugs.slice(0, 5).map((n) => (
                 <li key={n.slug}>

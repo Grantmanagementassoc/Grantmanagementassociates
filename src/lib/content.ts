@@ -82,7 +82,15 @@ export const primaryNav: NavGroup[] = [
     ],
   },
   { label: "Case Studies", href: "/case-studies" },
-  { label: "Articles", href: "/articles" },
+  {
+    label: "Articles",
+    href: "/articles",
+    children: [
+      { label: "Funding Pulse", href: "/articles#funding-pulse", description: "Our weekly grant and policy outlook." },
+      { label: "Playbooks", href: "/playbooks", description: "In-depth funding guides by sector." },
+      { label: "All Articles", href: "/articles#all-articles", description: "Funding strategy and policy analysis." },
+    ],
+  },
   { label: "Results", href: "/results" },
   { label: "Newsletters", href: "/newsletters" },
 ];
@@ -113,6 +121,7 @@ export const footerNav = [
       { label: "All Resources", href: "/resources" },
       { label: "KCA Methodology & Guide", href: "/methodology" },
       { label: "Articles", href: "/articles" },
+      { label: "Playbooks", href: "/playbooks" },
       { label: "Case Studies", href: "/case-studies" },
       { label: "Results", href: "/results" },
       { label: "Funding Assessment", href: "/assessment" },

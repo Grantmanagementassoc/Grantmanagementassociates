@@ -33,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/results",
     "/methodology",
     "/articles",
+    "/playbooks",
     "/newsletters",
     "/responsible-ai",
     "/assessment",
