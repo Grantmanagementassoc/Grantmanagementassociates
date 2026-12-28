@@ -19,8 +19,8 @@ function ArticleCard({ post }: { post: Article }) {
       <article className="glass h-full rounded-2xl overflow-hidden flex flex-col transition-all duration-300 relative group-hover:border-cyan-400/30">
         <div className="p-8 flex-grow flex flex-col relative z-20">
           {hasImage(post) ? (
-            <div className="w-full h-48 mb-6 rounded-xl overflow-hidden relative border border-white/5 shrink-0 bg-black/20">
-              <img src={post.image} alt="" loading="lazy" className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500" />
+            <div className="w-full h-48 mb-6 rounded-xl overflow-hidden relative border border-white/5 shrink-0 bg-[#223A71]/5">
+              <img src={post.image} alt="" loading="lazy" className="object-contain w-full h-full" />
             </div>
           ) : (
             <div className="w-full h-48 mb-6 rounded-xl border border-white/5 shrink-0 bg-gradient-to-br from-[#223A71] to-[#3567B4] flex items-center justify-center p-6 text-center">
