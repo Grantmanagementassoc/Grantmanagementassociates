@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 const GA_ID = "G-F228CZMQ4G";
 const CONSENT_KEY = "gma-cookie-consent";

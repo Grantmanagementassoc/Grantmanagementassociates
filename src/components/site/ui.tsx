@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site/link";
 import type { ReactNode } from "react";
 import { AnimatedNumber } from "./animated-number";
 import { ScrollReveal } from "./scroll-reveal";

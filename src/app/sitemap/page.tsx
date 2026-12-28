@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { Section, Eyebrow, GlassCard, Breadcrumbs, BackgroundGrid } from "@/components/site/ui";
 import { services, industries, caseStudies } from "@/lib/content";
 

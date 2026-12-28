@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Eyebrow, Breadcrumbs, BackgroundGrid } from "@/components/site/ui";
 import { KcaClient } from "./kca-client";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 export const metadata: Metadata = {
   title: "Key Considerations Analysis (KCA) Methodology — Go/No-Go Decision Engine",
