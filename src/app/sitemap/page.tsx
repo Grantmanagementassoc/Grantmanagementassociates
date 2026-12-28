@@ -78,9 +78,9 @@ export default function SitemapPage() {
           </GlassCard>
 
           <GlassCard hover={false}>
-            <div className="text-xs uppercase tracking-widest text-cyan-300">Results & Case Studies</div>
+            <div className="text-xs uppercase tracking-widest text-cyan-300">Awards & Case Studies</div>
             <ul className="mt-4 space-y-2">
-              <li><Link className="text-muted hover:text-foreground font-medium" href="/results">All Signature Results</Link></li>
+              <li><Link className="text-muted hover:text-foreground font-medium" href="/results">All Awards</Link></li>
               <li><Link className="text-muted hover:text-foreground font-medium" href="/case-studies">Featured Case Studies</Link></li>
               {caseStudies.map((c) => (
                 <li key={c.slug}><Link className="text-muted hover:text-foreground" href={`/case-studies/${c.slug}`}>{c.client}</Link></li>

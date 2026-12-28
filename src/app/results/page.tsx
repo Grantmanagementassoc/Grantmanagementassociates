@@ -4,7 +4,7 @@ import { results, site } from "@/lib/content";
 import { ResultsClient } from "./results-client";
 
 export const metadata: Metadata = {
-  title: "Results — See how we win",
+  title: "Grant Awards",
   description: "A complete list of funding awards GMA has helped clients secure across energy, manufacturing, transit, and technology.",
 };
 
@@ -15,7 +15,7 @@ export default function CaseStudiesPage() {
         <BackgroundGrid />
         <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[900px] rounded-full bg-cyan-glow/10 blur-[120px] pointer-events-none" aria-hidden />
         <div className="relative mx-auto max-w-[1600px] px-6">
-          <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Results" }]} />
+          <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Awards" }]} />
           <div className="max-w-3xl">
             <Eyebrow>Signature wins</Eyebrow>
             <h1 className="mt-6 text-5xl md:text-7xl font-semibold text-foreground leading-[0.98]">

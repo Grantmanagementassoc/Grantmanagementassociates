@@ -5,9 +5,11 @@ export type Playbook = {
   pages: number;
   edition: string;
   href: string;
+  /** True when the link opens the PDF itself. */
+  pdf?: boolean;
 };
 
-/** Finished playbooks. Each links to its industry page, where the download form lives. */
+/** Finished playbooks. Most link to the industry page where the download form lives. */
 export const playbooks: Playbook[] = [
   {
     title: "The Defense Industrial Powerhouse",
@@ -35,5 +37,15 @@ export const playbooks: Playbook[] = [
     pages: 50,
     edition: "2026",
     href: "/industries/water-infrastructure",
+  },
+  {
+    title: "Every Home Served",
+    practice: "Tribal Water & Sanitation",
+    description:
+      "How Tribal councils can fund water and sanitation projects, meet match requirements and protect sovereignty in state agreements.",
+    pages: 42,
+    edition: "Version 1.6, 2026",
+    href: "/GMA_Every_Home_Served_v1.6_2026.pdf",
+    pdf: true,
   },
 ];

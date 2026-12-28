@@ -91,7 +91,7 @@ export const primaryNav: NavGroup[] = [
       { label: "All Articles", href: "/articles#all-articles", description: "Funding strategy and policy analysis." },
     ],
   },
-  { label: "Results", href: "/results" },
+  { label: "Awards", href: "/results" },
   { label: "Newsletters", href: "/newsletters" },
 ];
 
@@ -123,7 +123,7 @@ export const footerNav = [
       { label: "Articles", href: "/articles" },
       { label: "Playbooks", href: "/playbooks" },
       { label: "Case Studies", href: "/case-studies" },
-      { label: "Results", href: "/results" },
+      { label: "Awards", href: "/results" },
       { label: "Funding Assessment", href: "/assessment" },
       { label: "Responsible AI", href: "/responsible-ai" },
     ],
