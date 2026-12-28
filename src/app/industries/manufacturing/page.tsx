@@ -37,7 +37,7 @@ const capitalHighlights = [
   {
     title: "Manufacturing & Grant Track Record",
     metric: "$430M+",
-    desc: "Secured by GMA for industrial and manufacturing clients — including the $160M Microporous DOE award for domestic battery separator capacity."
+    desc: "Secured by GMA for industrial and manufacturing clients — including a $100M DOE grant and a $160M federal tax credit for Microporous's domestic battery separator capacity."
   },
   {
     title: "Federal Price Floors & Offtake",
