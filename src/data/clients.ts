@@ -1,13 +1,20 @@
-export const clients = [
+export type Client = {
+  name: string;
+  category: string;
+  /** Logo file kept on our own site. Clients without one show their name in type. */
+  image?: string;
+  /** The logo is white or pale, so it needs a dark background. */
+  darkTile?: boolean;
+};
+
+export const clients: Client[] = [
   {
     "name": "Adomani",
-    "category": "Public Company",
-    "domain": "adomani-italia.com"
+    "category": "Public Company"
   },
   {
     "name": "Adventist Health",
-    "category": "Nonprofit",
-    "domain": "ah.org"
+    "category": "Nonprofit"
   },
   {
     "name": "Aha Macav Power Service",
@@ -20,32 +27,17 @@ export const clients = [
   {
     "name": "Airloom",
     "category": "Private Company",
-    "domain": "airloom.co"
+    "image": "/logos/clients/airloom.webp"
   },
   {
     "name": "AJR Trucking",
     "category": "Private Company",
-    "domain": "ajrtrucking.com"
+    "image": "/logos/clients/ajr-trucking.webp",
+    "darkTile": true
   },
   {
     "name": "Alameda County",
-    "category": "State and Local Government",
-    "domain": "acgov.org"
-  },
-  {
-    "name": "Alameda County",
-    "category": "State and Local Government",
-    "domain": "acgov.org"
-  },
-  {
-    "name": "Alameda County",
-    "category": "State and Local Government",
-    "domain": "acgov.org"
-  },
-  {
-    "name": "Alameda County",
-    "category": "State and Local Government",
-    "domain": "acgov.org"
+    "category": "State and Local Government"
   },
   {
     "name": "Alameda Technologies",
@@ -53,23 +45,20 @@ export const clients = [
   },
   {
     "name": "Alaska Ocean Cluster",
-    "category": "Nonprofit",
-    "domain": "alaskaoceancluster.com"
+    "category": "Nonprofit"
   },
   {
     "name": "Allotrope Partners",
     "category": "Nonprofit",
-    "domain": "allotropepartners.com"
+    "image": "/logos/clients/allotrope-partners.webp"
   },
   {
     "name": "AltAir",
-    "category": "Private Company",
-    "domain": "altairglobal.com"
+    "category": "Private Company"
   },
   {
     "name": "Amber Kinetics",
-    "category": "Private Company",
-    "domain": "amberkinetics.com"
+    "category": "Private Company"
   },
   {
     "name": "Amber Semiconductor, Inc.",
@@ -82,47 +71,44 @@ export const clients = [
   {
     "name": "Ameresco",
     "category": "Private Company",
-    "domain": "ameresco.com"
+    "image": "/logos/clients/ameresco.webp"
   },
   {
     "name": "American Diversified",
-    "category": "Private Company",
-    "domain": "amerdiv.com"
+    "category": "Private Company"
   },
   {
     "name": "American Honda Motor Company, Inc.",
     "category": "Fortune 500",
-    "domain": "honda.com"
+    "image": "/logos/clients/american-honda-motor-company-inc.webp"
   },
   {
     "name": "Amply",
-    "category": "Private Company",
-    "domain": "amplysoft.com"
+    "category": "Private Company"
   },
   {
     "name": "Anser",
     "category": "Nonprofit",
-    "domain": "anser.org"
+    "image": "/logos/clients/anser.webp",
+    "darkTile": true
   },
   {
     "name": "Applied Thermoelectric Solutions",
     "category": "Private Company",
-    "domain": "thermoelectricsolutions.com"
+    "image": "/logos/clients/applied-thermoelectric-solutions.webp"
   },
   {
     "name": "Arkansas Construction Education",
     "category": "Foundation",
-    "domain": "myacef.org"
+    "image": "/logos/clients/arkansas-construction-education.webp"
   },
   {
     "name": "Armageddon Energy",
-    "category": "Private Company",
-    "domain": "armageddonenergy.com"
+    "category": "Private Company"
   },
   {
     "name": "ArrayPower",
-    "category": "Private Company",
-    "domain": "arraypower.com"
+    "category": "Private Company"
   },
   {
     "name": "Artic Web Foundation Inc.",
@@ -130,13 +116,12 @@ export const clients = [
   },
   {
     "name": "Ascend",
-    "category": "Private Company",
-    "domain": "ascendertx.com"
+    "category": "Private Company"
   },
   {
     "name": "ASHRAE",
     "category": "Nonprofit",
-    "domain": "ashrae.org"
+    "image": "/logos/clients/ashrae.webp"
   },
   {
     "name": "Association of Bay Area Governments",
@@ -145,22 +130,21 @@ export const clients = [
   {
     "name": "At One Ventures",
     "category": "Private Company",
-    "domain": "atoneventures.com"
+    "image": "/logos/clients/at-one-ventures.webp"
   },
   {
     "name": "ATEIOS",
     "category": "Private Company",
-    "domain": "ateios.com"
+    "image": "/logos/clients/ateios.webp"
   },
   {
     "name": "Atira",
-    "category": "Private Company",
-    "domain": "atiracing.com"
+    "category": "Private Company"
   },
   {
     "name": "Austin Air Systems",
     "category": "Private Company",
-    "domain": "austinair.com"
+    "image": "/logos/clients/austin-air-systems.webp"
   },
   {
     "name": "AutoTek Green",
@@ -169,11 +153,13 @@ export const clients = [
   {
     "name": "Avantus",
     "category": "Private Company",
-    "domain": "avantus.com.br"
+    "image": "/logos/clients/avantus.webp",
+    "darkTile": true
   },
   {
     "name": "Axiom Exergy",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/axiom-exergy.webp"
   },
   {
     "name": "B&A Grant Services & Software",
@@ -181,18 +167,15 @@ export const clients = [
   },
   {
     "name": "BARCO",
-    "category": "Private Company",
-    "domain": "barcodelookup.com"
+    "category": "Private Company"
   },
   {
     "name": "Battelle",
-    "category": "Nonprofit",
-    "domain": "battelle.org"
+    "category": "Nonprofit"
   },
   {
     "name": "Ben-En",
-    "category": "Other",
-    "domain": "benenden.co.uk"
+    "category": "Other"
   },
   {
     "name": "Bennet Environmental",
@@ -201,17 +184,16 @@ export const clients = [
   {
     "name": "Bering Sea Fishermen's Association",
     "category": "Nonprofit",
-    "domain": "bsfaak.org"
+    "image": "/logos/clients/bering-sea-fishermen-s-association.webp"
   },
   {
     "name": "Berkshire Hathaway Energy Company",
-    "category": "Fortune 500",
-    "domain": "bhenergy.com"
+    "category": "Fortune 500"
   },
   {
     "name": "Bidgely",
     "category": "Private Company",
-    "domain": "bidgely.com"
+    "image": "/logos/clients/bidgely.webp"
   },
   {
     "name": "Biodynamic Body Armor",
@@ -220,47 +202,49 @@ export const clients = [
   {
     "name": "Black & Veatch",
     "category": "Private Company",
-    "domain": "bv.com"
+    "image": "/logos/clients/black-veatch.webp",
+    "darkTile": true
   },
   {
     "name": "BLU3, Inc.",
     "category": "Private Company",
-    "domain": "bluinc.com"
+    "image": "/logos/clients/blu3-inc.webp"
   },
   {
     "name": "Blue Evolution",
-    "category": "Private Company",
-    "domain": "blueevolution.com"
+    "category": "Private Company"
   },
   {
     "name": "Blue Ocean Barns",
     "category": "Public Company",
-    "domain": "blueoceanbarns.com"
+    "image": "/logos/clients/blue-ocean-barns.webp",
+    "darkTile": true
   },
   {
     "name": "Blue Planet",
     "category": "Private Company",
-    "domain": "blue-planet-project.com"
+    "image": "/logos/clients/blue-planet.webp"
   },
   {
     "name": "BodySync",
     "category": "Private Company",
-    "domain": "bodysync.com"
+    "image": "/logos/clients/bodysync.webp"
   },
   {
     "name": "Bosch",
     "category": "Fortune 500",
-    "domain": "bosch.com"
+    "image": "/logos/clients/bosch.webp"
   },
   {
     "name": "Bowersox Investment Group",
     "category": "Private Company",
-    "domain": "bowersoxgroup.com"
+    "image": "/logos/clients/bowersox-investment-group.webp",
+    "darkTile": true
   },
   {
     "name": "BoxPower",
     "category": "Private Company",
-    "domain": "boxpower.io"
+    "image": "/logos/clients/boxpower.webp"
   },
   {
     "name": "Brickyard Creek Watershed Project",
@@ -269,11 +253,13 @@ export const clients = [
   {
     "name": "Breastfeed LA",
     "category": "Nonprofit",
-    "domain": "breastfeedla.org"
+    "image": "/logos/clients/breastfeed-la.webp",
+    "darkTile": true
   },
   {
     "name": "BRIDGE Housing Corporation",
-    "category": "Nonprofit"
+    "category": "Nonprofit",
+    "image": "/logos/clients/bridge-housing-corporation.webp"
   },
   {
     "name": "Butte Community Action Agency",
@@ -282,7 +268,7 @@ export const clients = [
   {
     "name": "Butte County Association of Governments",
     "category": "State and Local Government",
-    "domain": "bcag.org"
+    "image": "/logos/clients/butte-county-association-of-governments.webp"
   },
   {
     "name": "Butte County Economic Devlopment",
@@ -291,7 +277,7 @@ export const clients = [
   {
     "name": "Butte County Resource Conservation District",
     "category": "Private Company",
-    "domain": "bcrcd.org"
+    "image": "/logos/clients/butte-county-resource-conservation-district.webp"
   },
   {
     "name": "Butte Home Health, Inc.",
@@ -307,12 +293,14 @@ export const clients = [
   },
   {
     "name": "CABAN Systems",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/caban-systems.webp",
+    "darkTile": true
   },
   {
     "name": "Cal IPC",
     "category": "Nonprofit",
-    "domain": "cal-ipc.org"
+    "image": "/logos/clients/cal-ipc.webp"
   },
   {
     "name": "Cal Land Investors",
@@ -320,8 +308,7 @@ export const clients = [
   },
   {
     "name": "CalCann",
-    "category": "Private Company",
-    "domain": "calcannholdings.com"
+    "category": "Private Company"
   },
   {
     "name": "Calera Corporation",
@@ -330,7 +317,7 @@ export const clients = [
   {
     "name": "Calgren",
     "category": "Private Company",
-    "domain": "calgren.com"
+    "image": "/logos/clients/calgren.webp"
   },
   {
     "name": "California Center for Sustainable Energy",
@@ -338,7 +325,8 @@ export const clients = [
   },
   {
     "name": "California Certified Organic Farmers",
-    "category": "Nonprofit"
+    "category": "Nonprofit",
+    "image": "/logos/clients/california-certified-organic-farmers.webp"
   },
   {
     "name": "California EPA - State Water Resources Control Board",
@@ -347,41 +335,30 @@ export const clients = [
   {
     "name": "California Native Plant Society",
     "category": "Nonprofit",
-    "domain": "cnps.org"
+    "image": "/logos/clients/california-native-plant-society.webp",
+    "darkTile": true
   },
   {
     "name": "California Onsite Wastewater Association",
-    "category": "Association"
+    "category": "Association",
+    "image": "/logos/clients/california-onsite-wastewater-association.webp"
   },
   {
     "name": "California State University, Fresno",
-    "category": "Colleges and Universities",
-    "domain": "fresnostate.edu"
+    "category": "Colleges and Universities"
   },
   {
     "name": "CalSEED",
-    "category": "Association",
-    "domain": "calseed.org"
+    "category": "Association"
   },
   {
-    "name": "CALSTART",
+    "name": "CALSTART (now Catalyst Mobility)",
     "category": "Nonprofit",
-    "domain": "calstartuplawfirm.com"
-  },
-  {
-    "name": "CALSTART",
-    "category": "Nonprofit",
-    "domain": "calstartuplawfirm.com"
-  },
-  {
-    "name": "CALSTART",
-    "category": "Nonprofit",
-    "domain": "calstartuplawfirm.com"
+    "image": "/logos/clients/calstart.webp"
   },
   {
     "name": "Camelina Company",
-    "category": "Private Company",
-    "domain": "camelinacompany.es"
+    "category": "Private Company"
   },
   {
     "name": "Camelot Equestrian Park",
@@ -390,12 +367,12 @@ export const clients = [
   {
     "name": "Canary Biofuels",
     "category": "Private Company",
-    "domain": "canarybiofuels.com"
+    "image": "/logos/clients/canary-biofuels.webp"
   },
   {
     "name": "Capital Area Realtors Federal Credit Union",
     "category": "Nonprofit",
-    "domain": "carfcu.org"
+    "image": "/logos/clients/capital-area-realtors-federal-credit-union.webp"
   },
   {
     "name": "Carriere Energy 1, LLC",
@@ -403,7 +380,8 @@ export const clients = [
   },
   {
     "name": "Carter Wind",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/carter-wind.webp"
   },
   {
     "name": "Casa Systems, Inc",
@@ -416,12 +394,11 @@ export const clients = [
   {
     "name": "Casco Contractors",
     "category": "Private Company",
-    "domain": "cascocontractors.com"
+    "image": "/logos/clients/casco-contractors.webp"
   },
   {
     "name": "Cenergy",
-    "category": "Private Company",
-    "domain": "5cenergyinc.com"
+    "category": "Private Company"
   },
   {
     "name": "Center for International Trade and Development",
@@ -433,7 +410,8 @@ export const clients = [
   },
   {
     "name": "Central SPCA",
-    "category": "Nonprofit"
+    "category": "Nonprofit",
+    "image": "/logos/clients/central-spca.webp"
   },
   {
     "name": "Central Valley AG Grinding LLC",
@@ -442,27 +420,18 @@ export const clients = [
   {
     "name": "Chabin Concepts",
     "category": "Private Company",
-    "domain": "chabinconcepts.com"
+    "image": "/logos/clients/chabin-concepts.webp",
+    "darkTile": true
   },
   {
     "name": "Chargepoint",
     "category": "Private Company",
-    "domain": "chargepoint.com"
-  },
-  {
-    "name": "Chargepoint",
-    "category": "Private Company",
-    "domain": "chargepoint.com"
-  },
-  {
-    "name": "Chargepoint",
-    "category": "Private Company",
-    "domain": "chargepoint.com"
+    "image": "/logos/clients/chargepoint.webp"
   },
   {
     "name": "Chevron",
     "category": "Fortune 500",
-    "domain": "chevron.com"
+    "image": "/logos/clients/chevron.webp"
   },
   {
     "name": "Cicle, Inc.",
@@ -470,23 +439,19 @@ export const clients = [
   },
   {
     "name": "City of Anderson",
-    "category": "State and Local Government",
-    "domain": "cityofanderson.com"
+    "category": "State and Local Government"
   },
   {
     "name": "City of Bakersfield",
-    "category": "State and Local Government",
-    "domain": "bakersfieldcity.us"
+    "category": "State and Local Government"
   },
   {
     "name": "City of Chico",
-    "category": "State and Local Government",
-    "domain": "chico.ca.us"
+    "category": "State and Local Government"
   },
   {
     "name": "City of Clearlake",
-    "category": "State and Local Government",
-    "domain": "cityofclearlake.com"
+    "category": "State and Local Government"
   },
   {
     "name": "City of Lake Worth Beach",
@@ -494,18 +459,15 @@ export const clients = [
   },
   {
     "name": "City of Lakeport",
-    "category": "State and Local Government",
-    "domain": "cityoflakeport.com"
+    "category": "State and Local Government"
   },
   {
     "name": "City of Orland",
-    "category": "State and Local Government",
-    "domain": "orlando.gov"
+    "category": "State and Local Government"
   },
   {
     "name": "City of Phoenix",
-    "category": "State and Local Government",
-    "domain": "phoenixoregon.gov"
+    "category": "State and Local Government"
   },
   {
     "name": "City of Porterville",
@@ -513,33 +475,29 @@ export const clients = [
   },
   {
     "name": "City of Prescott",
-    "category": "State and Local Government",
-    "domain": "prescott-az.gov"
+    "category": "State and Local Government"
   },
   {
     "name": "City of Willows",
-    "category": "State and Local Government",
-    "domain": "cityofwillows.org"
+    "category": "State and Local Government"
   },
   {
     "name": "Clean Coalition",
     "category": "Nonprofit",
-    "domain": "clean-coalition.org"
+    "image": "/logos/clients/clean-coalition.webp"
   },
   {
     "name": "Clean Tech Grants",
-    "category": "Clean Energy",
-    "domain": "cleantechgrants.com"
+    "category": "Clean Energy"
   },
   {
     "name": "Cleantech San Diego",
-    "category": "Nonprofit",
-    "domain": "cleantechsandiego.org"
+    "category": "Nonprofit"
   },
   {
     "name": "Clemson University",
     "category": "Colleges and Universities",
-    "domain": "clemson.edu"
+    "image": "/logos/clients/clemson-university.webp"
   },
   {
     "name": "Climate Change and Emissions Management (CCEMC) Corporation",
@@ -551,18 +509,17 @@ export const clients = [
   },
   {
     "name": "Collaboratev",
-    "category": "Private Company",
-    "domain": "collaborate.vet"
+    "category": "Private Company"
   },
   {
     "name": "Columbia Packaging Group",
     "category": "Private Company",
-    "domain": "columbiapkg.com"
+    "image": "/logos/clients/columbia-packaging-group.webp",
+    "darkTile": true
   },
   {
     "name": "Common Mission Project",
-    "category": "Nonprofit",
-    "domain": "commonmission.us"
+    "category": "Nonprofit"
   },
   {
     "name": "Community Action Agency of Butte County, Inc.",
@@ -570,12 +527,13 @@ export const clients = [
   },
   {
     "name": "Community Action Partnership of Kern (capK)",
-    "category": "Nonprofit"
+    "category": "Nonprofit",
+    "image": "/logos/clients/community-action-partnership-of-kern-capk.webp"
   },
   {
     "name": "Community Environmental Council",
     "category": "Nonprofit",
-    "domain": "cecsb.org"
+    "image": "/logos/clients/community-environmental-council.webp"
   },
   {
     "name": "Concentric Energies and Resource Group",
@@ -583,18 +541,16 @@ export const clients = [
   },
   {
     "name": "ConSol",
-    "category": "Private Company",
-    "domain": "coned.com"
+    "category": "Private Company"
   },
   {
     "name": "Constructive Systems Inc.",
-    "category": "Private Company",
-    "domain": "constructivesystemsinc.com"
+    "category": "Private Company"
   },
   {
     "name": "Coulomb Solutions",
     "category": "Private Company",
-    "domain": "coulombsolutions.com"
+    "image": "/logos/clients/coulomb-solutions.webp"
   },
   {
     "name": "Coulomb Technologies",
@@ -602,13 +558,11 @@ export const clients = [
   },
   {
     "name": "County of Alameda",
-    "category": "State and Local Government",
-    "domain": "acgov.net"
+    "category": "State and Local Government"
   },
   {
     "name": "County of Mendocino",
-    "category": "State and Local Government",
-    "domain": "mendocino.ca.us"
+    "category": "State and Local Government"
   },
   {
     "name": "County of Riverside Economic Development Agency",
@@ -620,12 +574,12 @@ export const clients = [
   },
   {
     "name": "Cow Creek Tribe",
-    "category": "Tribal"
+    "category": "Tribal",
+    "image": "/logos/clients/cow-creek-tribe.webp"
   },
   {
     "name": "CSU Office of the Chancellor",
-    "category": "Colleges and Universities",
-    "domain": "calstate.edu"
+    "category": "Colleges and Universities"
   },
   {
     "name": "CUP Sciences",
@@ -634,22 +588,19 @@ export const clients = [
   {
     "name": "Current Ways",
     "category": "Other",
-    "domain": "currentways.com"
+    "image": "/logos/clients/current-ways.webp"
   },
   {
     "name": "D3 Technologies",
-    "category": "Private Company",
-    "domain": "8d.com"
+    "category": "Private Company"
   },
   {
     "name": "DC-America",
-    "category": "Private Company",
-    "domain": "dcamerica.net"
+    "category": "Private Company"
   },
   {
     "name": "Deep Sea Vision",
-    "category": "Nonprofit",
-    "domain": "deepseavision.com"
+    "category": "Nonprofit"
   },
   {
     "name": "Diamond House Recovery",
@@ -662,17 +613,17 @@ export const clients = [
   {
     "name": "Ebb Carbon",
     "category": "Private Company",
-    "domain": "ebbcarbon.com"
+    "image": "/logos/clients/ebb-carbon.webp"
   },
   {
     "name": "ECO TLP",
     "category": "Private Company",
-    "domain": "ecotlp.com"
+    "image": "/logos/clients/eco-tlp.webp",
+    "darkTile": true
   },
   {
     "name": "Ecology Action",
-    "category": "Nonprofit",
-    "domain": "ecology-action.org"
+    "category": "Nonprofit"
   },
   {
     "name": "Ecority",
@@ -680,18 +631,17 @@ export const clients = [
   },
   {
     "name": "Edisun",
-    "category": "Private Company",
-    "domain": "edisungroup.com"
+    "category": "Private Company"
   },
   {
     "name": "EJ Water",
     "category": "Nonprofit",
-    "domain": "ejwatercoop.com"
+    "image": "/logos/clients/ej-water.webp",
+    "darkTile": true
   },
   {
     "name": "El Dorado County",
-    "category": "State and Local Government",
-    "domain": "edcgov.us"
+    "category": "State and Local Government"
   },
   {
     "name": "Electric Vehicle Communities Alliance",
@@ -699,27 +649,26 @@ export const clients = [
   },
   {
     "name": "Element Energy",
-    "category": "Private Company",
-    "domain": "elementenergy.com"
+    "category": "Private Company"
   },
   {
     "name": "E-Motorwerks",
-    "category": "Private Company",
-    "domain": "emotorwerks.com"
+    "category": "Private Company"
   },
   {
     "name": "Emrgy",
     "category": "Private Company",
-    "domain": "emrgy.com"
+    "image": "/logos/clients/emrgy.webp"
   },
   {
     "name": "Enchanted Rock Energy",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/enchanted-rock-energy.webp",
+    "darkTile": true
   },
   {
     "name": "Endeavor Energy",
-    "category": "Private Company",
-    "domain": "endeavor-energy.com"
+    "category": "Private Company"
   },
   {
     "name": "ENEL X - North America",
@@ -728,8 +677,7 @@ export const clients = [
   },
   {
     "name": "Ener-core",
-    "category": "Private Company",
-    "domain": "enercoreservices.com"
+    "category": "Private Company"
   },
   {
     "name": "Energy and Environment, Inc.",
@@ -738,17 +686,18 @@ export const clients = [
   {
     "name": "Energy Systems Group",
     "category": "Private Company",
-    "domain": "energysystemsgroup.com"
+    "image": "/logos/clients/energy-systems-group.webp"
   },
   {
     "name": "Energy Vault",
     "category": "Private Company",
-    "domain": "energyvault.com"
+    "image": "/logos/clients/energy-vault.webp"
   },
   {
     "name": "Engie",
     "category": "Fortune 500",
-    "domain": "engie.fr"
+    "image": "/logos/clients/engie.webp",
+    "darkTile": true
   },
   {
     "name": "Enlytics",
@@ -757,12 +706,12 @@ export const clients = [
   {
     "name": "Environmental Health Coalition",
     "category": "Nonprofit",
-    "domain": "environmentalhealth.org"
+    "image": "/logos/clients/environmental-health-coalition.webp"
   },
   {
     "name": "Enzinc",
     "category": "Private Company",
-    "domain": "enzinc.com"
+    "image": "/logos/clients/enzinc.webp"
   },
   {
     "name": "e-Radio USA Inc.",
@@ -770,27 +719,24 @@ export const clients = [
   },
   {
     "name": "Etrans",
-    "category": "Private Company",
-    "domain": "etransfers.com"
-  },
-  {
-    "name": "Eventix",
-    "category": "Private Company",
-    "domain": "eventix.io"
-  },
-  {
-    "name": "Exodigo",
-    "category": "Private Company",
-    "domain": "exodigo.com"
-  },
-  {
-    "name": "Faith Technologies, Inc",
     "category": "Private Company"
   },
   {
-    "name": "Farad Power",
+    "name": "Eventix",
+    "category": "Private Company"
+  },
+  {
+    "name": "Exodigo",
+    "category": "Private Company"
+  },
+  {
+    "name": "Faith Technologies, Inc",
     "category": "Private Company",
-    "domain": "faradpower.com"
+    "image": "/logos/clients/faith-technologies-inc.webp"
+  },
+  {
+    "name": "Farad Power",
+    "category": "Private Company"
   },
   {
     "name": "Fastrack Power",
@@ -802,13 +748,11 @@ export const clients = [
   },
   {
     "name": "FlowTech",
-    "category": "Private Company",
-    "domain": "flowtech.co.uk"
+    "category": "Private Company"
   },
   {
     "name": "Form Energy",
-    "category": "Private Company",
-    "domain": "formenergy.com"
+    "category": "Private Company"
   },
   {
     "name": "FouthWave",
@@ -820,17 +764,17 @@ export const clients = [
   },
   {
     "name": "Frontier Wind",
-    "category": "Private Company",
-    "domain": "frontierwindows.net"
+    "category": "Private Company"
   },
   {
     "name": "FYTO, Inc.",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/fyto-inc.webp"
   },
   {
     "name": "Gallo",
     "category": "Private Company",
-    "domain": "gallowayprecision.com"
+    "image": "/logos/clients/gallo.webp"
   },
   {
     "name": "GCC Innovation",
@@ -838,13 +782,11 @@ export const clients = [
   },
   {
     "name": "Generate Capital",
-    "category": "Private Company",
-    "domain": "generatecapital.com"
+    "category": "Private Company"
   },
   {
     "name": "Genesis Dimensions",
-    "category": "Private Company",
-    "domain": "genesisdimensions.com"
+    "category": "Private Company"
   },
   {
     "name": "Georgia Alternative Fuels",
@@ -853,27 +795,25 @@ export const clients = [
   {
     "name": "GeoStabilization International",
     "category": "Private Company",
-    "domain": "geostabilization.com"
+    "image": "/logos/clients/geostabilization-international.webp"
   },
   {
     "name": "GKN Powder Metallurgy",
     "category": "Private Company",
-    "domain": "gknpm.com"
+    "image": "/logos/clients/gkn-powder-metallurgy.webp"
   },
   {
     "name": "Glenn County",
-    "category": "State and Local Government",
-    "domain": "countyofglenn.net"
+    "category": "State and Local Government"
   },
   {
     "name": "GoTenna",
-    "category": "Private Company",
-    "domain": "gotenna.com"
+    "category": "Private Company"
   },
   {
     "name": "Great River Energy",
     "category": "Nonprofit",
-    "domain": "greatriverenergy.com"
+    "image": "/logos/clients/great-river-energy.webp"
   },
   {
     "name": "Great Valley Center Legacy Funds",
@@ -881,8 +821,7 @@ export const clients = [
   },
   {
     "name": "Green H2",
-    "category": "Private Company",
-    "domain": "greenheck.com"
+    "category": "Private Company"
   },
   {
     "name": "Green Impact Manufacturing",
@@ -890,13 +829,11 @@ export const clients = [
   },
   {
     "name": "GreenDOT",
-    "category": "Private Company",
-    "domain": "greendot.com"
+    "category": "Private Company"
   },
   {
     "name": "Grossmont Union High School District",
-    "category": "Education",
-    "domain": "guhsd.net"
+    "category": "Education"
   },
   {
     "name": "Gruppo EF Technologies USA",
@@ -905,12 +842,13 @@ export const clients = [
   {
     "name": "Handsome Brook Farms",
     "category": "Private Company",
-    "domain": "handsomebrookfarms.com"
+    "image": "/logos/clients/handsome-brook-farms.webp",
+    "darkTile": true
   },
   {
     "name": "HDR Inc.",
     "category": "Private Company",
-    "domain": "hdrinc.com"
+    "image": "/logos/clients/hdr-inc.webp"
   },
   {
     "name": "Holocene Climate Corporation",
@@ -918,22 +856,22 @@ export const clients = [
   },
   {
     "name": "Home Place Pastures Farm",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/home-place-pastures-farm.webp"
   },
   {
     "name": "Honeywell",
     "category": "Fortune 500",
-    "domain": "honeywell.com"
+    "image": "/logos/clients/honeywell.webp"
   },
   {
     "name": "Hoonah Indian Association",
-    "category": "Tribal",
-    "domain": "hiatribe.org"
+    "category": "Tribal"
   },
   {
     "name": "Housing Tools",
     "category": "Private Company",
-    "domain": "housing-tools.com"
+    "image": "/logos/clients/housing-tools.webp"
   },
   {
     "name": "Howard Developments",
@@ -949,13 +887,13 @@ export const clients = [
   },
   {
     "name": "IISLab",
-    "category": "Other",
-    "domain": "iis-lab.org"
+    "category": "Other"
   },
   {
     "name": "Intertie",
     "category": "Private Company",
-    "domain": "tiendainterrapidisimo.com"
+    "image": "/logos/clients/intertie.webp",
+    "darkTile": true
   },
   {
     "name": "Intinsycs",
@@ -975,13 +913,12 @@ export const clients = [
   },
   {
     "name": "Irwin Industries",
-    "category": "Private Company",
-    "domain": "irwinind.com"
+    "category": "Private Company"
   },
   {
     "name": "Jamboree Housing",
     "category": "Nonprofit",
-    "domain": "jamboreehousing.com"
+    "image": "/logos/clients/jamboree-housing.webp"
   },
   {
     "name": "JATON LLC",
@@ -989,12 +926,14 @@ export const clients = [
   },
   {
     "name": "Jesus Center of Butte County",
-    "category": "Nonprofit"
+    "category": "Nonprofit",
+    "image": "/logos/clients/jesus-center-of-butte-county.webp"
   },
   {
     "name": "JMA Wireless",
     "category": "Private Company",
-    "domain": "jmawireless.com"
+    "image": "/logos/clients/jma-wireless.webp",
+    "darkTile": true
   },
   {
     "name": "K2 Development Companies",
@@ -1011,7 +950,8 @@ export const clients = [
   {
     "name": "Kings View",
     "category": "Nonprofit",
-    "domain": "kingsview.lk"
+    "image": "/logos/clients/kings-view.webp",
+    "darkTile": true
   },
   {
     "name": "Kirell-Ingomar",
@@ -1019,17 +959,12 @@ export const clients = [
   },
   {
     "name": "KnewCo.",
-    "category": "Private Company",
-    "domain": "knewconscious.com"
+    "category": "Private Company"
   },
   {
     "name": "KSN Inc.",
     "category": "Private Company",
-    "domain": "ksninc.com"
-  },
-  {
-    "name": "LA Department of Transportation",
-    "category": "State and Local Government"
+    "image": "/logos/clients/ksn-inc.webp"
   },
   {
     "name": "LA Department of Transportation",
@@ -1041,12 +976,12 @@ export const clients = [
   },
   {
     "name": "Lake County",
-    "category": "Other",
-    "domain": "lakecountyil.gov"
+    "category": "Other"
   },
   {
     "name": "Lake Oroville Area Public Utility District",
-    "category": "Utility"
+    "category": "Utility",
+    "image": "/logos/clients/lake-oroville-area-public-utility-district.webp"
   },
   {
     "name": "Lake Pillsbury Properties Water Company",
@@ -1054,12 +989,13 @@ export const clients = [
   },
   {
     "name": "Lassen Municipal Utilities District",
-    "category": "Utility"
+    "category": "Utility",
+    "image": "/logos/clients/lassen-municipal-utilities-district.webp"
   },
   {
     "name": "Leviton",
     "category": "Private Company",
-    "domain": "leviton.com"
+    "image": "/logos/clients/leviton.webp"
   },
   {
     "name": "Lindo Channel Monitoring Program",
@@ -1067,7 +1003,8 @@ export const clients = [
   },
   {
     "name": "LLG Engineers",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/llg-engineers.webp"
   },
   {
     "name": "Logan Industries International Corporation",
@@ -1076,31 +1013,29 @@ export const clients = [
   {
     "name": "Longobart-Ross Consulting",
     "category": "Private Company",
-    "domain": "longobart-ross.com"
+    "image": "/logos/clients/longobart-ross-consulting.webp"
   },
   {
     "name": "Loop Energy",
-    "category": "Private Company",
-    "domain": "loopenergy.com"
+    "category": "Private Company"
   },
   {
     "name": "Lucid Energy",
-    "category": "Private Company",
-    "domain": "lucid-energy.com"
+    "category": "Private Company"
   },
   {
     "name": "Lundberg Family Farms",
     "category": "Private Company",
-    "domain": "lundberg.com"
+    "image": "/logos/clients/lundberg-family-farms.webp"
   },
   {
     "name": "Magnelan",
-    "category": "Private Company",
-    "domain": "landro.no"
+    "category": "Private Company"
   },
   {
     "name": "Manex Manufacturing",
-    "category": "Nonprofit"
+    "category": "Nonprofit",
+    "image": "/logos/clients/manex-manufacturing.webp"
   },
   {
     "name": "Mariani Energy 1, LLC",
@@ -1112,11 +1047,13 @@ export const clients = [
   },
   {
     "name": "Marine Group Boat Works, LLC",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/marine-group-boat-works-llc.webp"
   },
   {
     "name": "Massachusetts Materials Technologies",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/massachusetts-materials-technologies.webp"
   },
   {
     "name": "Max Renewables LLC",
@@ -1125,31 +1062,33 @@ export const clients = [
   {
     "name": "MBK Engineers",
     "category": "Private Company",
-    "domain": "mbkengineers.com"
+    "image": "/logos/clients/mbk-engineers.webp",
+    "darkTile": true
   },
   {
     "name": "McAllister & Quinn",
     "category": "Private Company",
-    "domain": "jm-aq.com"
+    "image": "/logos/clients/mcallister-quinn.webp"
   },
   {
     "name": "McConnell Foundation",
     "category": "Foundation",
-    "domain": "mcconnellfoundation.ca"
+    "image": "/logos/clients/mcconnell-foundation.webp"
   },
   {
     "name": "MCHC Health Centers",
     "category": "Nonprofit",
-    "domain": "mchcinc.org"
+    "image": "/logos/clients/mchc-health-centers.webp"
   },
   {
     "name": "Medstar Washington Hospital  Center",
-    "category": "Nonprofit"
+    "category": "Nonprofit",
+    "image": "/logos/clients/medstar-washington-hospital-center.webp",
+    "darkTile": true
   },
   {
     "name": "Mendocino County",
-    "category": "State and Local Government",
-    "domain": "mendocinotourism.org"
+    "category": "State and Local Government"
   },
   {
     "name": "Michigan DOT",
@@ -1158,13 +1097,12 @@ export const clients = [
   {
     "name": "Microporous, LLC",
     "category": "Private Company",
-    "image": "/logos/microporous_net.png",
-    "domain": "microporous.net"
+    "image": "/logos/clients/microporous-llc.webp"
   },
   {
     "name": "MidAmerican Energy Company",
     "category": "Utility",
-    "domain": "therecplex.com"
+    "image": "/logos/clients/midamerican-energy-company.webp"
   },
   {
     "name": "Mindfulness Project e.V.",
@@ -1177,31 +1115,33 @@ export const clients = [
   {
     "name": "Modesto Junior College",
     "category": "Colleges and Universities",
-    "domain": "mjc.edu"
+    "image": "/logos/clients/modesto-junior-college.webp",
+    "darkTile": true
   },
   {
     "name": "Modoc Medical Center",
     "category": "State and Local Government",
-    "domain": "modocmedicalcenter.org"
+    "image": "/logos/clients/modoc-medical-center.webp"
   },
   {
     "name": "MOLEAER INC.",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/moleaer-inc.webp",
+    "darkTile": true
   },
   {
     "name": "Momentum",
     "category": "Other",
-    "domain": "momentumdash.com"
+    "image": "/logos/clients/momentum.webp"
   },
   {
     "name": "Montrose Environmental",
-    "category": "Public Company",
-    "domain": "montrose-env.com"
+    "category": "Public Company"
   },
   {
     "name": "Morgan Olson",
     "category": "Private Company",
-    "domain": "morganolson.com"
+    "image": "/logos/clients/morgan-olson.webp"
   },
   {
     "name": "Moxie Seed",
@@ -1210,7 +1150,7 @@ export const clients = [
   {
     "name": "National Asian Pacific Center on Aging",
     "category": "Nonprofit",
-    "domain": "napca.org"
+    "image": "/logos/clients/national-asian-pacific-center-on-aging.webp"
   },
   {
     "name": "National Carbon Technologies",
@@ -1218,7 +1158,9 @@ export const clients = [
   },
   {
     "name": "National Strategies, Inc.",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/national-strategies-inc.webp",
+    "darkTile": true
   },
   {
     "name": "Native Village of Crooked Creed",
@@ -1226,12 +1168,13 @@ export const clients = [
   },
   {
     "name": "Nativus Power",
-    "category": "Private Company",
-    "domain": "nativuspower.com"
+    "category": "Private Company"
   },
   {
     "name": "Natural Ocean Well Co.",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/natural-ocean-well-co.webp",
+    "darkTile": true
   },
   {
     "name": "Neuro Health Foundation",
@@ -1251,23 +1194,21 @@ export const clients = [
   },
   {
     "name": "Nikola",
-    "category": "Private Company",
-    "domain": "nikolamotor.com"
+    "category": "Private Company"
   },
   {
     "name": "NISC",
     "category": "Private Company",
-    "domain": "nisc.coop"
+    "image": "/logos/clients/nisc.webp"
   },
   {
     "name": "Noresco",
     "category": "Private Company",
-    "domain": "noresco.com"
+    "image": "/logos/clients/noresco.webp"
   },
   {
     "name": "NorTec",
-    "category": "State and Local Government",
-    "domain": "nortecorrientes.com"
+    "category": "State and Local Government"
   },
   {
     "name": "North American Repower",
@@ -1276,17 +1217,18 @@ export const clients = [
   {
     "name": "Northwood Technical College",
     "category": "Colleges and Universities",
-    "domain": "northwoodtech.edu"
+    "image": "/logos/clients/northwood-technical-college.webp"
   },
   {
     "name": "NRG",
     "category": "Public Company",
-    "domain": "nrg.com"
+    "image": "/logos/clients/nrg.webp"
   },
   {
     "name": "Nussbaum",
     "category": "Private Company",
-    "domain": "nussbaum.com"
+    "image": "/logos/clients/nussbaum.webp",
+    "darkTile": true
   },
   {
     "name": "Ohio DOT",
@@ -1298,28 +1240,27 @@ export const clients = [
   },
   {
     "name": "OhmConnect",
-    "category": "Private Company",
-    "domain": "ohmconnect.com"
+    "category": "Private Company"
   },
   {
     "name": "One World Play Project",
     "category": "Private Company",
-    "domain": "oneworldplayproject.com"
+    "image": "/logos/clients/one-world-play-project.webp",
+    "darkTile": true
   },
   {
     "name": "Opus One",
-    "category": "Public Company",
-    "domain": "opusonewinery.com"
+    "category": "Public Company"
   },
   {
     "name": "Oregon Institute of Technology",
     "category": "Colleges and Universities",
-    "domain": "oit.edu"
+    "image": "/logos/clients/oregon-institute-of-technology.webp"
   },
   {
     "name": "Oregon State University",
     "category": "Colleges and Universities",
-    "domain": "oregonstate.edu"
+    "image": "/logos/clients/oregon-state-university.webp"
   },
   {
     "name": "Orion Racking",
@@ -1327,8 +1268,7 @@ export const clients = [
   },
   {
     "name": "PacStar",
-    "category": "Public Company",
-    "domain": "pacstarfinancial.com"
+    "category": "Public Company"
   },
   {
     "name": "Painted Desert Energy",
@@ -1345,12 +1285,12 @@ export const clients = [
   {
     "name": "Paradise Irrigation District",
     "category": "Private Company",
-    "domain": "pidwater.com"
+    "image": "/logos/clients/paradise-irrigation-district.webp"
   },
   {
     "name": "Paradise Recreation and Park District",
     "category": "State and Local Government",
-    "domain": "paradiseprpd.com"
+    "image": "/logos/clients/paradise-recreation-and-park-district.webp"
   },
   {
     "name": "Paratelic Systems",
@@ -1358,38 +1298,36 @@ export const clients = [
   },
   {
     "name": "Patheon",
-    "category": "Public Company",
-    "domain": "patheon.com"
+    "category": "Public Company"
   },
   {
     "name": "Pathion",
     "category": "Private Company",
-    "domain": "pathion.com"
+    "image": "/logos/clients/pathion.webp"
   },
   {
     "name": "PBS KVIE",
-    "category": "Nonprofit",
-    "domain": "kvie.org"
+    "category": "Nonprofit"
   },
   {
     "name": "Pepsi Corporation",
     "category": "Fortune 500",
-    "domain": "pepsico.com"
+    "image": "/logos/clients/pepsi-corporation.webp"
   },
   {
     "name": "Phoenix Plastics",
     "category": "Private Company",
-    "domain": "phoenixplastics.com"
+    "image": "/logos/clients/phoenix-plastics.webp"
   },
   {
     "name": "Photometics",
-    "category": "Private Company",
-    "domain": "photometics.com"
+    "category": "Private Company"
   },
   {
     "name": "PIB Law",
     "category": "Private Company",
-    "domain": "piblaw.com"
+    "image": "/logos/clients/pib-law.webp",
+    "darkTile": true
   },
   {
     "name": "PinTail Energy",
@@ -1397,28 +1335,28 @@ export const clients = [
   },
   {
     "name": "Planes of Fame Air Museum",
-    "category": "Nonprofit",
-    "domain": "planesoffame.org"
+    "category": "Nonprofit"
   },
   {
     "name": "POM Wonderful",
     "category": "Private Company",
-    "domain": "pomwonderful.com"
+    "image": "/logos/clients/pom-wonderful.webp",
+    "darkTile": true
   },
   {
     "name": "Port of Long Beach",
-    "category": "State and Local Government",
-    "domain": "polb.com"
+    "category": "State and Local Government"
   },
   {
     "name": "Portland Cement Association",
     "category": "Nonprofit",
-    "domain": "cement.org"
+    "image": "/logos/clients/portland-cement-association.webp",
+    "darkTile": true
   },
   {
     "name": "Portland State University",
     "category": "Colleges and Universities",
-    "domain": "pdx.edu"
+    "image": "/logos/clients/portland-state-university.webp"
   },
   {
     "name": "Power Anywhere USA",
@@ -1426,33 +1364,29 @@ export const clients = [
   },
   {
     "name": "Power Play",
-    "category": "Other",
-    "domain": "powerplay.com"
+    "category": "Other"
   },
   {
     "name": "PowerHydrant",
     "category": "Private Company",
-    "domain": "powerhydrant.com"
+    "image": "/logos/clients/powerhydrant.webp"
   },
   {
     "name": "POWIN",
-    "category": "Private Company",
-    "domain": "pow-inc.com"
+    "category": "Private Company"
   },
   {
     "name": "Practical Academics",
-    "category": "Other",
-    "domain": "practicalacademics.com"
+    "category": "Other"
   },
   {
     "name": "Prelapse",
-    "category": "Private Company",
-    "domain": "prelapse.io"
+    "category": "Private Company"
   },
   {
     "name": "Premier Mushrooms",
     "category": "Private Company",
-    "domain": "premiermushrooms.com"
+    "image": "/logos/clients/premier-mushrooms.webp"
   },
   {
     "name": "Prevent Child Abuse California",
@@ -1460,8 +1394,7 @@ export const clients = [
   },
   {
     "name": "Primus Power",
-    "category": "Private Company",
-    "domain": "primuspower.com"
+    "category": "Private Company"
   },
   {
     "name": "Pro Polish / Funicular Energy",
@@ -1469,8 +1402,7 @@ export const clients = [
   },
   {
     "name": "Pronoia",
-    "category": "Private Company",
-    "domain": "pronoia.africa"
+    "category": "Private Company"
   },
   {
     "name": "Prosper Sustainability, LLC",
@@ -1482,18 +1414,15 @@ export const clients = [
   },
   {
     "name": "Public Health Institute",
-    "category": "Nonprofit",
-    "domain": "phi.org"
+    "category": "Nonprofit"
   },
   {
     "name": "Pure Forge",
-    "category": "Private Company",
-    "domain": "pureforge.com"
+    "category": "Private Company"
   },
   {
     "name": "PV Solutions",
-    "category": "Private Company",
-    "domain": "pv-solutions.com"
+    "category": "Private Company"
   },
   {
     "name": "Qnetic Corporation",
@@ -1501,8 +1430,7 @@ export const clients = [
   },
   {
     "name": "R Terra",
-    "category": "Other",
-    "domain": "rterra.com.br"
+    "category": "Other"
   },
   {
     "name": "R3 Renewables LLC",
@@ -1515,12 +1443,12 @@ export const clients = [
   {
     "name": "Ramapo College of New Jersey",
     "category": "Colleges and Universities",
-    "domain": "ramapo.edu"
+    "image": "/logos/clients/ramapo-college-of-new-jersey.webp",
+    "darkTile": true
   },
   {
     "name": "Reactivate",
-    "category": "Private Company",
-    "domain": "reactivateconsulting.com.au"
+    "category": "Private Company"
   },
   {
     "name": "Red Bank and Reeds Creek Watershed Projects",
@@ -1528,8 +1456,7 @@ export const clients = [
   },
   {
     "name": "Recargo",
-    "category": "Private Company",
-    "domain": "recargo.com.au"
+    "category": "Private Company"
   },
   {
     "name": "Regional Climate Project Working Group",
@@ -1538,7 +1465,7 @@ export const clients = [
   {
     "name": "ReJoule",
     "category": "Private Company",
-    "domain": "rejouleenergy.com"
+    "image": "/logos/clients/rejoule.webp"
   },
   {
     "name": "Renewable Developers",
@@ -1554,7 +1481,8 @@ export const clients = [
   },
   {
     "name": "Resource Development Associates",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/resource-development-associates.webp"
   },
   {
     "name": "Revo Electric Powertrains",
@@ -1567,7 +1495,7 @@ export const clients = [
   {
     "name": "Ride Zum",
     "category": "Private Company",
-    "domain": "ridezum.com"
+    "image": "/logos/clients/ride-zum.webp"
   },
   {
     "name": "Rio Tinto Borates and Lithium",
@@ -1580,12 +1508,12 @@ export const clients = [
   },
   {
     "name": "Roanoke Electric Cooperative",
-    "category": "Utility"
+    "category": "Utility",
+    "image": "/logos/clients/roanoke-electric-cooperative.webp"
   },
   {
     "name": "Rock Creek Reclamation District",
-    "category": "Utility",
-    "domain": "rockcreekreclamation.com"
+    "category": "Utility"
   },
   {
     "name": "Romeo Power, Inc.",
@@ -1594,11 +1522,12 @@ export const clients = [
   {
     "name": "RV Jensen",
     "category": "Private Company",
-    "domain": "rvjensen.com"
+    "image": "/logos/clients/rv-jensen.webp"
   },
   {
     "name": "Sacramento Municipal Utility District",
-    "category": "Utility"
+    "category": "Utility",
+    "image": "/logos/clients/sacramento-municipal-utility-district.webp"
   },
   {
     "name": "Sacramento - San Joaquin Delta Conservancy",
@@ -1610,13 +1539,11 @@ export const clients = [
   },
   {
     "name": "SafeR3",
-    "category": "Other",
-    "domain": "saferwholesale.com"
+    "category": "Other"
   },
   {
     "name": "San Mateo County",
-    "category": "State and Local Government",
-    "domain": "smccd.edu"
+    "category": "State and Local Government"
   },
   {
     "name": "Sandell Development LLC",
@@ -1625,7 +1552,7 @@ export const clients = [
   {
     "name": "Santa Barbara MTD",
     "category": "State and Local Government",
-    "domain": "sbmtd.gov"
+    "image": "/logos/clients/santa-barbara-mtd.webp"
   },
   {
     "name": "Santa Cruz Metropolitan Transit District",
@@ -1634,17 +1561,16 @@ export const clients = [
   {
     "name": "Santa Lucia Preserve",
     "category": "Private Company",
-    "domain": "santaluciapreserve.com"
+    "image": "/logos/clients/santa-lucia-preserve.webp",
+    "darkTile": true
   },
   {
     "name": "Savion Energy",
-    "category": "Private Company",
-    "domain": "savionenergy.com"
+    "category": "Private Company"
   },
   {
     "name": "Schneider Electric",
-    "category": "Private Company",
-    "domain": "se.com"
+    "category": "Private Company"
   },
   {
     "name": "SCS Renewables",
@@ -1652,18 +1578,17 @@ export const clients = [
   },
   {
     "name": "See Political",
-    "category": "Other",
-    "domain": "seepolitical.com"
+    "category": "Other"
   },
   {
     "name": "Sepion",
     "category": "Private Company",
-    "domain": "sepiontechnologies.com"
+    "image": "/logos/clients/sepion.webp",
+    "darkTile": true
   },
   {
     "name": "Severn",
-    "category": "Private Company",
-    "domain": "severnschool.com"
+    "category": "Private Company"
   },
   {
     "name": "Shasta County RTPA",
@@ -1679,13 +1604,13 @@ export const clients = [
   },
   {
     "name": "Shell Oil",
-    "category": "Fortune 500",
-    "domain": "shell-lubes.co.jp"
+    "category": "Fortune 500"
   },
   {
     "name": "Siemens Industry, Inc.",
     "category": "Private Company",
-    "domain": "siemens.com"
+    "image": "/logos/clients/siemens-industry-inc.webp",
+    "darkTile": true
   },
   {
     "name": "Sierra Nevada Conservancy",
@@ -1694,7 +1619,7 @@ export const clients = [
   {
     "name": "Sigma Powertrain",
     "category": "Private Company",
-    "domain": "sigmapowertrain.com"
+    "image": "/logos/clients/sigma-powertrain.webp"
   },
   {
     "name": "SignetEV",
@@ -1703,7 +1628,8 @@ export const clients = [
   {
     "name": "Sistine Solar",
     "category": "Private Company",
-    "domain": "sistinesolar.com"
+    "image": "/logos/clients/sistine-solar.webp",
+    "darkTile": true
   },
   {
     "name": "SJV Biodiesel",
@@ -1711,32 +1637,29 @@ export const clients = [
   },
   {
     "name": "Solar City",
-    "category": "Public Company",
-    "domain": "solarcityenergysolutions.com"
+    "category": "Public Company"
   },
   {
     "name": "Solar Code",
-    "category": "Other",
-    "domain": "solarcode.com"
+    "category": "Other"
   },
   {
     "name": "South Feather Power and Water",
-    "category": "Utility"
+    "category": "Utility",
+    "image": "/logos/clients/south-feather-power-and-water.webp"
   },
   {
     "name": "SPARKL",
-    "category": "Private Company",
-    "domain": "sparklight.com"
+    "category": "Private Company"
   },
   {
     "name": "Sparks Consulting",
-    "category": "Private Company",
-    "domain": "sparks-consulting.ch"
+    "category": "Private Company"
   },
   {
     "name": "Stable Auto",
     "category": "Private Company",
-    "domain": "stable.auto"
+    "image": "/logos/clients/stable-auto.webp"
   },
   {
     "name": "Stairways Recovery, Inc.",
@@ -1744,8 +1667,7 @@ export const clients = [
   },
   {
     "name": "Stanford University",
-    "category": "Colleges and Universities",
-    "domain": "stanford.edu"
+    "category": "Colleges and Universities"
   },
   {
     "name": "Starfire Capital Partners",
@@ -1753,12 +1675,12 @@ export const clients = [
   },
   {
     "name": "Stark Area Regional Transit Authority",
-    "category": "State and Local Government"
+    "category": "State and Local Government",
+    "image": "/logos/clients/stark-area-regional-transit-authority.webp"
   },
   {
     "name": "State of Colorado",
-    "category": "State and Local Government",
-    "domain": "stateofcoloradofinancings.com"
+    "category": "State and Local Government"
   },
   {
     "name": "State of Michigan Transportation",
@@ -1766,8 +1688,7 @@ export const clients = [
   },
   {
     "name": "State of New Jersey",
-    "category": "State and Local Government",
-    "domain": "nj.gov"
+    "category": "State and Local Government"
   },
   {
     "name": "Steer Davies Gleave",
@@ -1780,16 +1701,16 @@ export const clients = [
   {
     "name": "StorEn",
     "category": "Private Company",
-    "domain": "storenvy.com"
+    "image": "/logos/clients/storen.webp"
   },
   {
     "name": "StormFisher Ltd.",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/stormfisher-ltd.webp"
   },
   {
     "name": "Strategic Growth Council",
-    "category": "State and Local Government",
-    "domain": "strategicgrowthcouncil.com"
+    "category": "State and Local Government"
   },
   {
     "name": "Stuart Management LLC",
@@ -1797,11 +1718,13 @@ export const clients = [
   },
   {
     "name": "Sumitomo Corporation of Americas",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/sumitomo-corporation-of-americas.webp"
   },
   {
     "name": "Sunsweet Growers",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/sunsweet-growers.webp"
   },
   {
     "name": "Superior Solar Project",
@@ -1810,7 +1733,8 @@ export const clients = [
   {
     "name": "Surface Tech",
     "category": "Other",
-    "domain": "surface-tech.com"
+    "image": "/logos/clients/surface-tech.webp",
+    "darkTile": true
   },
   {
     "name": "Surprise Valley Geothermal",
@@ -1818,52 +1742,52 @@ export const clients = [
   },
   {
     "name": "Sustainable Silicon Valley",
-    "category": "Nonprofit",
-    "domain": "sustainablesv.org"
+    "category": "Nonprofit"
   },
   {
     "name": "Sylvatex",
     "category": "Private Company",
-    "domain": "sylvatex.com"
+    "image": "/logos/clients/sylvatex.webp"
   },
   {
     "name": "Synova",
-    "category": "Private Company",
-    "domain": "synova.ch"
+    "category": "Private Company"
   },
   {
     "name": "Tahoe-Reno Industrial Park",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/tahoe-reno-industrial-park.webp"
   },
   {
     "name": "TeMix",
     "category": "Other",
-    "domain": "temixa.com"
+    "image": "/logos/clients/temix.webp",
+    "darkTile": true
   },
   {
     "name": "Terra Verde",
-    "category": "Other",
-    "domain": "terra-verde.ch"
+    "category": "Other"
   },
   {
     "name": "TerViva",
     "category": "Private Company",
-    "domain": "terviva.com"
+    "image": "/logos/clients/terviva.webp",
+    "darkTile": true
   },
   {
     "name": "Tesla Motors",
-    "category": "Fortune 500",
-    "domain": "teslamotorsclub.com"
+    "category": "Fortune 500"
   },
   {
     "name": "The Change Leader",
     "category": "Other",
-    "domain": "changinghighered.com"
+    "image": "/logos/clients/the-change-leader.webp",
+    "darkTile": true
   },
   {
     "name": "The Ferguson Group",
     "category": "Other",
-    "domain": "thefergusongroup.com"
+    "image": "/logos/clients/the-ferguson-group.webp"
   },
   {
     "name": "The Obodo Collective",
@@ -1871,31 +1795,29 @@ export const clients = [
   },
   {
     "name": "Thermalito Water and Sewer District",
-    "category": "Utility"
+    "category": "Utility",
+    "image": "/logos/clients/thermalito-water-and-sewer-district.webp"
   },
   {
     "name": "ThermoLift",
-    "category": "Private Company",
-    "domain": "thermolift.com"
+    "category": "Private Company"
   },
   {
     "name": "Thorn Run",
-    "category": "Other",
-    "domain": "thornrunchiropractic.com"
+    "category": "Other"
   },
   {
     "name": "Three Rivers Levee Improvement Authority (TRLIA)",
-    "category": "Utility"
+    "category": "Utility",
+    "image": "/logos/clients/three-rivers-levee-improvement-authority-trlia.webp"
   },
   {
     "name": "Timco International",
-    "category": "Other",
-    "domain": "timcotr.com"
+    "category": "Other"
   },
   {
     "name": "Town of Paradise",
-    "category": "State and Local Government",
-    "domain": "townofparadise.com"
+    "category": "State and Local Government"
   },
   {
     "name": "Town of Portola",
@@ -1904,12 +1826,12 @@ export const clients = [
   {
     "name": "Trevi Systems",
     "category": "Private Company",
-    "domain": "trevisystems.com"
+    "image": "/logos/clients/trevi-systems.webp"
   },
   {
     "name": "Trex",
     "category": "Other",
-    "domain": "trex-arms.com"
+    "image": "/logos/clients/trex.webp"
   },
   {
     "name": "Trilithon Capital",
@@ -1922,11 +1844,13 @@ export const clients = [
   {
     "name": "True North Housing Alliance",
     "category": "Nonprofit",
-    "domain": "truenorthbutte.org"
+    "image": "/logos/clients/true-north-housing-alliance.webp"
   },
   {
     "name": "Tulare County Regional Transit Agency",
-    "category": "State and Local Government"
+    "category": "State and Local Government",
+    "image": "/logos/clients/tulare-county-regional-transit-agency.webp",
+    "darkTile": true
   },
   {
     "name": "Ultra High Materials",
@@ -1938,8 +1862,7 @@ export const clients = [
   },
   {
     "name": "United Hydrogen",
-    "category": "Private Company",
-    "domain": "unitedhydrogen.com"
+    "category": "Private Company"
   },
   {
     "name": "United Needs",
@@ -1952,61 +1875,62 @@ export const clients = [
   {
     "name": "Universal Fuel Technologies",
     "category": "Private Company",
-    "domain": "unifuel.in"
+    "image": "/logos/clients/universal-fuel-technologies.webp"
   },
   {
     "name": "Universe Energy",
-    "category": "Private Company",
-    "domain": "universeenergy.ai"
+    "category": "Private Company"
   },
   {
     "name": "University of Alaska, Fairbanks",
     "category": "Colleges and Universities",
-    "domain": "uaf.edu"
+    "image": "/logos/clients/university-of-alaska-fairbanks.webp"
   },
   {
     "name": "University of California, Riverside",
     "category": "Colleges and Universities",
-    "domain": "ucr.edu"
+    "image": "/logos/clients/university-of-california-riverside.webp",
+    "darkTile": true
   },
   {
     "name": "Upendo",
-    "category": "Private Company",
-    "domain": "goupendo.com"
+    "category": "Private Company"
   },
   {
     "name": "Urban X",
-    "category": "Private Company",
-    "domain": "urban-x.com"
+    "category": "Private Company"
   },
   {
     "name": "Valor Equity Partners",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/valor-equity-partners.webp"
   },
   {
     "name": "Verdagy",
     "category": "Private Company",
-    "domain": "verdagy.com"
+    "image": "/logos/clients/verdagy.webp",
+    "darkTile": true
   },
   {
     "name": "Veterans Housing Development",
-    "category": "State and Local Government",
-    "domain": "veteranshousingdevelopment.org"
+    "category": "State and Local Government"
   },
   {
     "name": "Viatec",
     "category": "Nonprofit",
-    "domain": "viatec.ua"
+    "image": "/logos/clients/viatec.webp",
+    "darkTile": true
   },
   {
     "name": "VideoMaker",
     "category": "Other",
-    "domain": "videomaker.com"
+    "image": "/logos/clients/videomaker.webp",
+    "darkTile": true
   },
   {
     "name": "Village MD",
     "category": "Private Company",
-    "domain": "villagemd.com"
+    "image": "/logos/clients/village-md.webp"
   },
   {
     "name": "Volta Charging, LLC",
@@ -2014,8 +1938,7 @@ export const clients = [
   },
   {
     "name": "Volvo Car USA",
-    "category": "Fortune 500",
-    "domain": "volvocars.com"
+    "category": "Fortune 500"
   },
   {
     "name": "Ward Telematics",
@@ -2024,22 +1947,20 @@ export const clients = [
   {
     "name": "Water and Land Solutions",
     "category": "Private Company",
-    "domain": "waterandlandsolutions.com"
+    "image": "/logos/clients/water-and-land-solutions.webp"
   },
   {
     "name": "WaterFunder",
     "category": "Private Company",
-    "domain": "waterfunder.com"
+    "image": "/logos/clients/waterfunder.webp"
   },
   {
     "name": "WattHub",
-    "category": "Private Company",
-    "domain": "watthub.com"
+    "category": "Private Company"
   },
   {
     "name": "Watts On",
-    "category": "Other",
-    "domain": "watts-online.jp"
+    "category": "Other"
   },
   {
     "name": "Webber Creek",
@@ -2051,12 +1972,12 @@ export const clients = [
   },
   {
     "name": "WIH Resource Group",
-    "category": "Other",
-    "domain": "wihrg.com"
+    "category": "Other"
   },
   {
     "name": "Willdan Engineering",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/willdan-engineering.webp"
   },
   {
     "name": "Wind Harvest International",
@@ -2064,18 +1985,18 @@ export const clients = [
   },
   {
     "name": "World lab",
-    "category": "Other",
-    "domain": "worldlabel.com"
+    "category": "Other"
   },
   {
     "name": "Wrightspeed, Inc.",
-    "category": "Private Company"
+    "category": "Private Company",
+    "image": "/logos/clients/wrightspeed-inc.webp"
   },
   {
     "name": "Xcimer Energy, Inc.",
     "category": "Private Company",
-    "image": "/logos/xcimer_net.png",
-    "domain": "xcimer.net"
+    "image": "/logos/clients/xcimer-energy-inc.webp",
+    "darkTile": true
   },
   {
     "name": "Xtreme Energetics (XE Solar)",
@@ -2083,8 +2004,7 @@ export const clients = [
   },
   {
     "name": "Yakama Forest Products",
-    "category": "Private Company",
-    "domain": "yakamaforestproducts.com"
+    "category": "Private Company"
   },
   {
     "name": "Yield RMG",
@@ -2092,13 +2012,12 @@ export const clients = [
   },
   {
     "name": "Youth Business USA",
-    "category": "Nonprofit",
-    "domain": "ybusa.org"
+    "category": "Nonprofit"
   },
   {
     "name": "Yuba College",
     "category": "Colleges and Universities",
-    "domain": "yc.yccd.edu"
+    "image": "/logos/clients/yuba-college.webp"
   },
   {
     "name": "ZAP Construction",
@@ -2106,8 +2025,7 @@ export const clients = [
   },
   {
     "name": "Zep Solar",
-    "category": "Private Company",
-    "domain": "zepsolar.com"
+    "category": "Private Company"
   },
   {
     "name": "ZeroNet Go LLC",
@@ -2116,17 +2034,15 @@ export const clients = [
   {
     "name": "ZEV Station",
     "category": "Private Company",
-    "domain": "zev-station.com"
+    "image": "/logos/clients/zev-station.webp"
   },
   {
     "name": "Zevv",
-    "category": "Private Company",
-    "domain": "zevv.com"
+    "category": "Private Company"
   },
   {
     "name": "Zip Power",
-    "category": "Other",
-    "domain": "zippower.com"
+    "category": "Other"
   },
   {
     "name": "Wallace Chan Farms",
@@ -2139,27 +2055,25 @@ export const clients = [
   {
     "name": "Quantum Loophole",
     "category": "Other",
-    "domain": "quantumloophole.com"
+    "image": "/logos/clients/quantum-loophole.webp"
   },
   {
     "name": "Precast-Prestressed Concrete Institute",
-    "category": "Other",
-    "domain": "pci.org"
+    "category": "Other"
   },
   {
     "name": "Pacific Environment",
     "category": "Other",
-    "domain": "pacificenvironment.org"
+    "image": "/logos/clients/pacific-environment.webp"
   },
   {
     "name": "Next NRG",
     "category": "Other",
-    "domain": "nextnrg.it"
+    "image": "/logos/clients/next-nrg.webp"
   },
   {
     "name": "Migo",
-    "category": "Other",
-    "domain": "mi5.gov.uk"
+    "category": "Other"
   },
   {
     "name": "LOKL Wind",
@@ -2168,7 +2082,7 @@ export const clients = [
   {
     "name": "Innophos",
     "category": "Other",
-    "domain": "innophos.com"
+    "image": "/logos/clients/innophos.webp"
   },
   {
     "name": "Global Rice Solutions",
@@ -2176,17 +2090,17 @@ export const clients = [
   },
   {
     "name": "Controlled Thermal Resources",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/controlled-thermal-resources.webp",
+    "darkTile": true
   },
   {
     "name": "American River Dental",
-    "category": "Other",
-    "domain": "americanriverdental.com"
+    "category": "Other"
   },
   {
     "name": "Inlyte Energy",
-    "category": "Other",
-    "domain": "inlyteenergy.com"
+    "category": "Other"
   },
   {
     "name": "Cove, PBC",
@@ -2195,7 +2109,7 @@ export const clients = [
   {
     "name": "Avalo",
     "category": "Other",
-    "domain": "avaloncommunities.com"
+    "image": "/logos/clients/avalo.webp"
   },
   {
     "name": "Aggreplex",
@@ -2216,17 +2130,17 @@ export const clients = [
   {
     "name": "Salt Lake City School District",
     "category": "Other",
-    "domain": "slcschools.org"
+    "image": "/logos/clients/salt-lake-city-school-district.webp"
   },
   {
     "name": "IMC-Metals America",
     "category": "Other",
-    "domain": "imc-ma.com"
+    "image": "/logos/clients/imc-metals-america.webp"
   },
   {
     "name": "Kent Power",
     "category": "Other",
-    "domain": "kps-austin-honda.com"
+    "image": "/logos/clients/kent-power.webp"
   },
   {
     "name": "Blue Arc Labs",
@@ -2235,7 +2149,8 @@ export const clients = [
   {
     "name": "Safe Food Alliance",
     "category": "Other",
-    "domain": "safefoodalliance.com"
+    "image": "/logos/clients/safe-food-alliance.webp",
+    "darkTile": true
   },
   {
     "name": "Carbon Solutions Northwest",
@@ -2243,7 +2158,9 @@ export const clients = [
   },
   {
     "name": "Shadelands Property and Business Improvement District",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/shadelands-property-and-business-improvement-district.webp",
+    "darkTile": true
   },
   {
     "name": "Ursa Mining",
@@ -2256,7 +2173,8 @@ export const clients = [
   {
     "name": "National Strategies",
     "category": "Other",
-    "domain": "nationalstrategies.com"
+    "image": "/logos/clients/national-strategies.webp",
+    "darkTile": true
   },
   {
     "name": "Jennings Public School District",
@@ -2265,31 +2183,29 @@ export const clients = [
   {
     "name": "Agra Public Schools",
     "category": "Other",
-    "domain": "agra.k12.ok.us"
+    "image": "/logos/clients/agra-public-schools.webp"
   },
   {
     "name": "Banner Public Affairs",
-    "category": "Other",
-    "domain": "bannerpublicaffairs.com"
+    "category": "Other"
   },
   {
     "name": "Bear Cognition",
-    "category": "Other",
-    "domain": "bearcognition.com"
+    "category": "Other"
   },
   {
     "name": "Central Electric Cooperative, Inc.",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/central-electric-cooperative-inc.webp"
   },
   {
     "name": "Centre WISP",
     "category": "Other",
-    "domain": "centrewisp.com"
+    "image": "/logos/clients/centre-wisp.webp"
   },
   {
     "name": "City of Lindsay",
-    "category": "Other",
-    "domain": "cityoflindsay.com"
+    "category": "Other"
   },
   {
     "name": "Divine Power LLC",
@@ -2298,17 +2214,17 @@ export const clients = [
   {
     "name": "Ecite Motors",
     "category": "Other",
-    "domain": "ecitemotors.com"
+    "image": "/logos/clients/ecite-motors.webp"
   },
   {
     "name": "Edelman",
     "category": "Other",
-    "domain": "edelman.com"
+    "image": "/logos/clients/edelman.webp",
+    "darkTile": true
   },
   {
     "name": "Global Power Products",
-    "category": "Other",
-    "domain": "globalpowerproducts.com"
+    "category": "Other"
   },
   {
     "name": "Joybound People and Pets",
@@ -2316,8 +2232,7 @@ export const clients = [
   },
   {
     "name": "Layer 9",
-    "category": "Other",
-    "domain": "layer3.xyz"
+    "category": "Other"
   },
   {
     "name": "Linoktech",
@@ -2330,32 +2245,35 @@ export const clients = [
   {
     "name": "Spatial Informatics Group, LLC",
     "category": "Other",
-    "image": "/logos/sig-gis_com.png",
-    "domain": "sig-gis.com"
+    "image": "/logos/clients/spatial-informatics-group-llc.webp",
+    "darkTile": true
   },
   {
     "name": "Spraying Systems",
     "category": "Other",
-    "domain": "spray.com"
+    "image": "/logos/clients/spraying-systems.webp"
   },
   {
     "name": "Switch Communications",
     "category": "Other",
-    "domain": "switchcommunications.co.uk"
+    "image": "/logos/clients/switch-communications.webp",
+    "darkTile": true
   },
   {
     "name": "Trilogy Networks, Inc.",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/trilogy-networks-inc.webp"
   },
   {
     "name": "United Plant Growers",
     "category": "Other",
-    "domain": "upg-grow.com"
+    "image": "/logos/clients/united-plant-growers.webp",
+    "darkTile": true
   },
   {
     "name": "Walker Engineering",
     "category": "Other",
-    "domain": "walkertx.com"
+    "image": "/logos/clients/walker-engineering.webp"
   },
   {
     "name": "Clean Bus Solutions",
@@ -2363,7 +2281,8 @@ export const clients = [
   },
   {
     "name": "Centrepolis Accelerator at Lawrence Technological University",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/centrepolis-accelerator-at-lawrence-technological-university.webp"
   },
   {
     "name": "American Association of Special Districts",
@@ -2387,25 +2306,23 @@ export const clients = [
   },
   {
     "name": "Aether Fuels",
-    "category": "Other",
-    "domain": "aetherfuels.com"
+    "category": "Other"
   },
   {
     "name": "Weyerhaeuser NR Company",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/weyerhaeuser-nr-company.webp"
   },
   {
     "name": "Moxy Oid",
     "category": "Other",
-    "domain": "moxyoid.com"
+    "image": "/logos/clients/moxy-oid.webp",
+    "darkTile": true
   },
   {
     "name": "McKinstry Essention",
-    "category": "Other"
-  },
-  {
-    "name": "Diamond House Recovery",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/mckinstry-essention.webp"
   },
   {
     "name": "TRM Energy Solutions, LLC",
@@ -2413,50 +2330,51 @@ export const clients = [
   },
   {
     "name": "Hearst Media Production Group, LLC",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/hearst-media-production-group-llc.webp",
+    "darkTile": true
   },
   {
     "name": "Starz Electronics",
-    "category": "Other",
-    "domain": "starzelectronics.com"
+    "category": "Other"
   },
   {
     "name": "Mainspring Energy",
     "category": "Other",
-    "domain": "mainspringenergy.com"
+    "image": "/logos/clients/mainspring-energy.webp"
   },
   {
     "name": "Connect Humanity",
-    "category": "Other",
-    "domain": "connecthumanity.fund"
+    "category": "Other"
   },
   {
     "name": "WSU Tech",
     "category": "Other",
-    "domain": "wsutech.edu"
+    "image": "/logos/clients/wsu-tech.webp"
   },
   {
     "name": "Greenlining Institute",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/greenlining-institute.webp"
   },
   {
     "name": "Tilson",
-    "category": "Other",
-    "domain": "tilsonhomes.com"
+    "category": "Other"
   },
   {
     "name": "LiCAP Technologies",
-    "category": "Other",
-    "domain": "licaptech.com"
+    "category": "Other"
   },
   {
     "name": "RaceTrac",
     "category": "Other",
-    "domain": "racetrac.com"
+    "image": "/logos/clients/racetrac.webp"
   },
   {
     "name": "Umami Bioworks",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/umami-bioworks.webp",
+    "darkTile": true
   },
   {
     "name": "Monarch Waste Technologies",
@@ -2469,12 +2387,12 @@ export const clients = [
   {
     "name": "XGS Energy",
     "category": "Other",
-    "domain": "xgsenergy.com"
+    "image": "/logos/clients/xgs-energy.webp",
+    "darkTile": true
   },
   {
     "name": "Orbillion Bio",
-    "category": "Other",
-    "domain": "orbillion.com"
+    "category": "Other"
   },
   {
     "name": "Natures Delight Organics, Inc.",
@@ -2482,8 +2400,7 @@ export const clients = [
   },
   {
     "name": "Manaflex",
-    "category": "Other",
-    "domain": "manaflex.com"
+    "category": "Other"
   },
   {
     "name": "Keyawa Orchards",
@@ -2492,7 +2409,7 @@ export const clients = [
   {
     "name": "GAWFCO",
     "category": "Other",
-    "domain": "gawfco.com"
+    "image": "/logos/clients/gawfco.webp"
   },
   {
     "name": "Dignity Educational & Workforce Solutions",
@@ -2501,56 +2418,50 @@ export const clients = [
   {
     "name": "Aspen Environmental Group",
     "category": "Other",
-    "domain": "aspeneg.com"
+    "image": "/logos/clients/aspen-environmental-group.webp",
+    "darkTile": true
   },
   {
     "name": "GridWrap",
-    "category": "Other",
-    "domain": "gridwrap.com"
+    "category": "Other"
   },
   {
     "name": "Seven States Power Corporation",
-    "category": "Other"
+    "category": "Other",
+    "image": "/logos/clients/seven-states-power-corporation.webp"
   },
   {
     "name": "Phoenix Solar Thermal",
     "category": "Other",
-    "domain": "phoenixsolarthermal.com"
+    "image": "/logos/clients/phoenix-solar-thermal.webp"
   },
   {
     "name": "First America",
-    "category": "Other",
-    "domain": "firstam.com"
+    "category": "Other"
   },
   {
     "name": "Sol by Sunna Design",
-    "category": "Other",
-    "domain": "solarlighting.com"
+    "category": "Other"
   },
   {
     "name": "A2 Energy",
-    "category": "Other",
-    "domain": "1a-energy.ch"
+    "category": "Other"
   },
   {
     "name": "Carbon Blade",
-    "category": "Other",
-    "domain": "carbon-blade.com"
+    "category": "Other"
   },
   {
     "name": "Heroik Strategies",
-    "category": "Other",
-    "domain": "heroikstrategies.com"
+    "category": "Other"
   },
   {
     "name": "Precision AI",
-    "category": "Other",
-    "domain": "precisionairandplumbing.com"
+    "category": "Other"
   },
   {
     "name": "Engo Planet",
-    "category": "Other",
-    "domain": "engoplanet.com"
+    "category": "Other"
   },
   {
     "name": "Dishaka, LLC",
@@ -2563,18 +2474,17 @@ export const clients = [
   {
     "name": "Golden Empire Transit (GET) Bus",
     "category": "Other",
-    "image": "/logos/getbus_org.png",
-    "domain": "getbus.org"
+    "image": "/logos/clients/golden-empire-transit-get-bus.webp"
   },
   {
     "name": "Materials Processing Institute",
     "category": "Other",
-    "domain": "mpiuk.com"
+    "image": "/logos/clients/materials-processing-institute.webp"
   },
   {
     "name": "Unico Properties",
     "category": "Other",
-    "domain": "unicoprop.com"
+    "image": "/logos/clients/unico-properties.webp"
   },
   {
     "name": "Redflow, LLC",
@@ -2583,12 +2493,11 @@ export const clients = [
   {
     "name": "Endurant Energy",
     "category": "Other",
-    "domain": "endurant.com"
+    "image": "/logos/clients/endurant-energy.webp"
   },
   {
     "name": "Solano County",
-    "category": "Other",
-    "domain": "solanocounty.com"
+    "category": "Other"
   },
   {
     "name": "Stritchco EVS LLC",
@@ -2596,23 +2505,23 @@ export const clients = [
   },
   {
     "name": "DC Energy Services",
-    "category": "Other",
-    "domain": "dcenergyservices.com"
+    "category": "Other"
   },
   {
     "name": "Omega Walnut",
     "category": "Other",
-    "domain": "omegawalnut.com"
+    "image": "/logos/clients/omega-walnut.webp",
+    "darkTile": true
   },
   {
     "name": "Gigablue",
     "category": "Other",
-    "domain": "gigablue.de"
+    "image": "/logos/clients/gigablue.webp",
+    "darkTile": true
   },
   {
     "name": "Trigo",
-    "category": "Other",
-    "domain": "trigo-group.com"
+    "category": "Other"
   },
   {
     "name": "Estes Energy Solutions",
@@ -2624,27 +2533,27 @@ export const clients = [
   },
   {
     "name": "G2H2 Inc.",
-    "category": "Other",
-    "domain": "ghincea.eu"
-  },
-  {
-    "name": "Reactive Technologies USA Inc.",
     "category": "Other"
   },
   {
-    "name": "Ames Goldsmith",
+    "name": "Reactive Technologies USA Inc.",
     "category": "Other",
-    "domain": "amesgoldsmith.com"
+    "image": "/logos/clients/reactive-technologies-usa-inc.webp",
+    "darkTile": true
+  },
+  {
+    "name": "Ames Goldsmith",
+    "category": "Other"
   },
   {
     "name": "Converge Strategies",
     "category": "Other",
-    "domain": "convergestrategies.com"
+    "image": "/logos/clients/converge-strategies.webp",
+    "darkTile": true
   },
   {
     "name": "Universal Energy",
-    "category": "Other",
-    "domain": "universalenergy.com"
+    "category": "Other"
   },
   {
     "name": "Alternative Life Cycles, LLC",
@@ -2665,12 +2574,14 @@ export const clients = [
   {
     "name": "Scout Economics",
     "category": "Other",
-    "domain": "scouteconomics.com"
+    "image": "/logos/clients/scout-economics.webp",
+    "darkTile": true
   },
   {
     "name": "Simplifyber",
     "category": "Other",
-    "domain": "simplifyber.com"
+    "image": "/logos/clients/simplifyber.webp",
+    "darkTile": true
   },
   {
     "name": "Pacific-Ultrapower Chinese Station",
@@ -2678,7 +2589,6 @@ export const clients = [
   },
   {
     "name": "GRIT, LLC",
-    "category": "Other",
-    "domain": "grit-llc.com"
+    "category": "Other"
   }
 ];

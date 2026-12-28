@@ -3,13 +3,8 @@
 import { useState } from "react";
 import { Section } from "@/components/site/ui";
 import { ClientLogoCard } from "@/components/site/client-logo-card";
+import type { Client } from "@/data/clients";
 import { ScrollReveal } from "@/components/site/scroll-reveal";
-
-type Client = {
-  name: string;
-  domain?: string;
-  category?: string;
-};
 
 export function ClientsClient({ clients }: { clients: Client[] }) {
   const groupedClients = clients.reduce((acc, client) => {
@@ -23,8 +18,8 @@ export function ClientsClient({ clients }: { clients: Client[] }) {
   const [activeCategory, setActiveCategory] = useState(categories[0]);
 
   const displayedClients = activeCategory === "All" 
-    ? clients 
-    : groupedClients[activeCategory];
+    ? [...clients]
+    : [...groupedClients[activeCategory]];
 
   return (
     <>
@@ -49,9 +44,9 @@ export function ClientsClient({ clients }: { clients: Client[] }) {
         
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-6 relative z-10">
           {displayedClients
-            .sort((a, b) => a.name.localeCompare(b.name))
-            .map((client, idx) => (
-              <ClientLogoCard key={`${activeCategory}-${idx}`} client={client} />
+            .sort((a, b) => Number(!a.image) - Number(!b.image) || a.name.localeCompare(b.name))
+            .map((client) => (
+              <ClientLogoCard key={client.name} client={client} />
           ))}
         </div>
       </Section>

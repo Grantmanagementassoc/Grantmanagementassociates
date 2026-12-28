@@ -1,51 +1,51 @@
 "use client";
 import { useState, useEffect } from "react";
 
-const LOGOS = [
+// Logos are kept on our own site. Names without a verified logo show as text.
+const LOGOS: { name: string; image?: string }[] = [
   { name: "Rio Tinto", image: "/logos/rio-tinto.svg" },
   { name: "Enel", image: "/logos/enel.svg" },
-  { name: "Siemens", domain: "siemens.com" },
-  { name: "San Jose Water", domain: "sjwater.com" },
-  { name: "American Honda", domain: "honda.com" },
-  { name: "ASHRAE", domain: "ashrae.org" },
-  { name: "Kubota", domain: "kubota.com" },
-  { name: "BARCO", domain: "barco.com" },
-  { name: "Berkshire Hathaway Energy", domain: "brkenergy.com" },
-  { name: "Bosch", domain: "bosch.com" },
-  { name: "Butte County", domain: "bcag.org" },
-  { name: "CalSEED", domain: "calseed.fund" },
-  { name: "CALSTART", domain: "calstart.org" },
-  { name: "ChargePoint", domain: "chargepoint.com" },
-  { name: "Chevron", domain: "chevron.com" },
-  { name: "City of Bakersfield", domain: "bakersfieldcity.us" },
-  { name: "City of Chico", domain: "chico.ca.us" },
-  { name: "City of Lake Worth Beach", domain: "lakeworthbeachfl.gov" },
-  { name: "EJ Water", domain: "ejwatercoop.com" },
-  { name: "El Dorado County", domain: "edcgov.us" },
-  { name: "Exodigo", domain: "exodigo.com" },
-  { name: "Great River Energy", domain: "greatriverenergy.com" },
-  { name: "Honeywell", domain: "honeywell.com" },
-  { name: "Iowa DOT", domain: "iowadot.gov" },
-  { name: "Irwin Industries", domain: "irwinindustries.com" },
-  { name: "JMA Wireless", domain: "jmawireless.com" },
-  { name: "LA DOT", domain: "ladot.lacity.org" },
-  { name: "Microporous", domain: "microporous.net" },
-  { name: "MidAmerican Energy", domain: "midamericanenergy.com" },
-  { name: "GET Bus", domain: "getbus.org" },
-  { name: "Banner Public Affairs", domain: "bannerpublicaffairs.com" },
-  { name: "Volvo", domain: "volvocars.com" },
-  { name: "Wrightspeed", domain: "wrightspeed.com" },
-  { name: "Xcimer Energy", domain: "xcimer.net" },
-  { name: "UC Riverside", domain: "ucr.edu" },
-  { name: "Tesla", domain: "tesla.com" },
-  { name: "Shasta RTA", domain: "srta.ca.gov" },
-  { name: "Shell", domain: "shell.com" },
-  { name: "Engie", domain: "engie.com" },
-  { name: "PepsiCo", domain: "pepsico.com" },
-  { name: "Lassen MUD", domain: "lmud.org" },
+  { name: "Siemens" },
+  { name: "San Jose Water" },
+  { name: "American Honda", image: "/logos/clients/american-honda-motor-company-inc.webp" },
+  { name: "ASHRAE", image: "/logos/clients/ashrae.webp" },
+  { name: "Kubota" },
+  { name: "BARCO" },
+  { name: "Berkshire Hathaway Energy" },
+  { name: "Bosch", image: "/logos/clients/bosch.webp" },
+  { name: "Butte County Association of Governments", image: "/logos/clients/butte-county-association-of-governments.webp" },
+  { name: "CALSTART", image: "/logos/clients/calstart.webp" },
+  { name: "ChargePoint", image: "/logos/clients/chargepoint.webp" },
+  { name: "Chevron", image: "/logos/clients/chevron.webp" },
+  { name: "City of Bakersfield" },
+  { name: "City of Chico" },
+  { name: "City of Lake Worth Beach" },
+  { name: "EJ Water" },
+  { name: "El Dorado County" },
+  { name: "Exodigo" },
+  { name: "Great River Energy", image: "/logos/clients/great-river-energy.webp" },
+  { name: "Honeywell", image: "/logos/clients/honeywell.webp" },
+  { name: "Iowa DOT" },
+  { name: "Irwin Industries" },
+  { name: "JMA Wireless" },
+  { name: "LA DOT" },
+  { name: "Microporous", image: "/logos/clients/microporous-llc.webp" },
+  { name: "MidAmerican Energy", image: "/logos/clients/midamerican-energy-company.webp" },
+  { name: "GET Bus", image: "/logos/clients/golden-empire-transit-get-bus.webp" },
+  { name: "Banner Public Affairs" },
+  { name: "Volvo" },
+  { name: "Wrightspeed", image: "/logos/clients/wrightspeed-inc.webp" },
+  { name: "Xcimer Energy" },
+  { name: "UC Riverside" },
+  { name: "Tesla" },
+  { name: "Shasta RTA" },
+  { name: "Shell" },
+  { name: "Engie" },
+  { name: "PepsiCo", image: "/logos/clients/pepsi-corporation.webp" },
+  { name: "Lassen MUD", image: "/logos/clients/lassen-municipal-utilities-district.webp" },
 ];
 
-function LogoItem({ logo, colorMode = "grayscale" }: { logo: typeof LOGOS[0] & { image?: string; domain?: string }; colorMode?: "grayscale" | "color" }) {
+function LogoItem({ logo, colorMode = "grayscale" }: { logo: (typeof LOGOS)[number]; colorMode?: "grayscale" | "color" }) {
   const [error, setError] = useState(false);
   const [mounted, setMounted] = useState(false);
 
@@ -55,7 +55,7 @@ function LogoItem({ logo, colorMode = "grayscale" }: { logo: typeof LOGOS[0] & {
 
   if (!mounted) return null;
 
-  if (error) {
+  if (error || !logo.image) {
     return (
       <div className={`transition-colors text-lg md:text-xl font-display tracking-tight flex items-center h-12 ${colorMode === "grayscale" ? "text-muted opacity-50" : "text-foreground opacity-100"}`}>
         {logo.name}
@@ -67,7 +67,7 @@ function LogoItem({ logo, colorMode = "grayscale" }: { logo: typeof LOGOS[0] & {
     <div className={`flex items-center justify-center h-12 transition-all dark:bg-white/90 dark:p-1.5 dark:rounded-lg ${colorMode === "grayscale" ? "opacity-50 grayscale hover:opacity-100 hover:grayscale-0" : "opacity-100 grayscale-0"}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={logo.image || `https://icon.horse/icon/${logo.domain}`}
+        src={logo.image}
         alt={logo.name}
         width={140}
         height={32}
