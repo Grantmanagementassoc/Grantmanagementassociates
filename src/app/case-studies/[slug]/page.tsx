@@ -52,7 +52,7 @@ export default async function CaseStudyDetail({ params }: { params: Promise<Para
       <Section>
         {cs.contentHtml ? (
           <div className="glass rounded-3xl p-8 md:p-14 border border-glass-border">
-            <article className="prose prose-invert prose-lg max-w-none text-muted prose-img:rounded-xl prose-img:shadow-md" dangerouslySetInnerHTML={{ __html: cs.contentHtml }} />
+            <article className="prose dark:prose-invert prose-lg max-w-none text-muted prose-headings:text-foreground prose-h2:text-2xl prose-h2:mt-8 first:prose-h2:mt-0 prose-a:text-sky-700 dark:prose-a:text-cyan-300 prose-img:rounded-xl prose-img:shadow-md" dangerouslySetInnerHTML={{ __html: cs.contentHtml }} />
           </div>
         ) : (
           <div className="grid md:grid-cols-3 gap-6">
