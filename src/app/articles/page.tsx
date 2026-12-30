@@ -1,8 +1,9 @@
 import { articles, categories } from "@/lib/scraped-articles";
+import { PlaybookCards } from "@/components/site/playbook-cards";
 import { ArticlesClient } from "./articles-client";
 
 export const metadata = {
-  title: "Articles",
+  title: "Articles, Funding Pulse and Playbooks",
   description: "Stay up to date with the latest grant opportunities, case studies, and industry trends.",
 };
 
@@ -13,14 +14,14 @@ export default function ArticlesPage() {
         <header className="mb-16 text-center relative z-10 max-w-3xl mx-auto">
           <div className="text-xs font-semibold tracking-widest uppercase text-cyan-300 mb-4">Latest Insights</div>
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 font-display">
-            ARTICLES
+            Articles
           </h1>
           <p className="text-xl text-muted max-w-2xl mx-auto leading-relaxed">
             Stay up to date with the latest grant opportunities, strategies, and industry trends.
           </p>
         </header>
 
-        <ArticlesClient items={articles} categories={categories} />
+        <ArticlesClient items={articles} categories={categories} playbooks={<PlaybookCards />} />
       </div>
     </main>
   );

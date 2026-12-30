@@ -90,7 +90,7 @@ export default function DefenseTechnologyPage() {
             THE DEFENSE<br/>INDUSTRIAL<br/>POWERHOUSE
           </h1>
           <p className="text-lg md:text-xl text-white/80 max-w-3xl leading-relaxed mb-12">
-            A 155-page field guide for taking a defense tech company from a post-Series B capability gap to an enduring, program-of-record-holding industrial supplier — built on named case studies, not composite examples.
+            A 163-page field guide for taking a defense tech company from a post-Series B capability gap to an enduring, program-of-record-holding industrial supplier — built on named case studies, not composite examples.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center gap-6 mb-24">
@@ -108,7 +108,7 @@ export default function DefenseTechnologyPage() {
           {/* Bottom Stats */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-10 border-t border-white/10">
             <div>
-              <div className="text-4xl font-bold text-[#dca43d] mb-3">155</div>
+              <div className="text-4xl font-bold text-[#dca43d] mb-3">163</div>
               <div className="text-sm text-white/60">Pages of practitioner guidance</div>
             </div>
             <div>
